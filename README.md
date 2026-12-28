@@ -1,0 +1,35 @@
+# Détection de défauts couche par couche sur images de lit de poudre (LPBF)
+
+[![Tests](https://github.com/Imranch4/lpbf-defect-detection/actions/workflows/tests.yml/badge.svg)](https://github.com/Imranch4/lpbf-defect-detection/actions/workflows/tests.yml)
+
+**Un réseau de neurones léger repère-t-il les anomalies d'un lit de poudre mieux qu'une méthode simple, et avec combien de fausses alertes par couche ?**
+
+En fusion laser sur lit de poudre (LPBF), une pièce métallique se construit couche après couche : la machine étale une fine couche de poudre, puis un laser la fait fondre aux bons endroits. Une caméra photographie chaque couche. Le projet analyse ces images pour aider un ingénieur procédé à choisir les couches à vérifier.
+
+## Avancement
+
+- [x] 0. Préparation ([détails](docs/00_preparation.md))
+- [ ] 1. Comprendre le procédé
+- [ ] 2. Explorer les données
+- [ ] 3. Cahier des charges
+- [ ] 4. Prétraitement
+- [ ] 5. Validation croisée par couche
+- [ ] 6. Méthodes simples
+- [ ] 7. U-Net léger
+- [ ] 8. Évaluation
+- [ ] 9. Indicateurs par couche
+- [ ] 10. Tableau de bord
+- [ ] 11. Documentation
+
+## Installation (Windows)
+
+```powershell
+py -3.13 -m venv .venv
+.venv\Scripts\python -m pip install -r requirements.txt
+.venv\Scripts\python src\verifier_poste.py
+.venv\Scripts\python -m pytest -q
+```
+
+Les images se téléchargent à part : voir [data/README.md](data/README.md).
+
+Projet personnel, sans lien officiel avec Oak Ridge National Laboratory, qui a produit les données.
