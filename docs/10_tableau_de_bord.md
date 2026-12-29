@@ -6,6 +6,10 @@ Il aide un ingénieur à choisir la couche à regarder d'abord, puis les zones �
 
 ## L'ouvrir
 
+En ligne, avec 5 couches : https://lpbf-defect-detection.streamlit.app/
+
+Sur son PC :
+
 ```powershell
 .venv\Scripts\python -m streamlit run src\tableau_de_bord.py
 ```
