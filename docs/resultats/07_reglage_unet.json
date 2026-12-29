@@ -1,0 +1,733 @@
+{
+ "appareil": "Tesla T4",
+ "parametres_du_modele": 1942535,
+ "iterations": 3000,
+ "taille_lot": 8,
+ "vitesse": 0.001,
+ "graine": 42,
+ "reglage_toutes_couches": {
+  "defaut_ou_non": {
+   "precision": 0.794,
+   "rappel": 0.736,
+   "f1": 0.764,
+   "iou": 0.618
+  },
+  "f1_moyen_defauts": 0.547,
+  "par_classe": {
+   "Poudre": {
+    "precision": 0.976,
+    "rappel": 0.968,
+    "f1": 0.972,
+    "iou": 0.945
+   },
+   "Pièce": {
+    "precision": 0.935,
+    "rappel": 0.969,
+    "f1": 0.952,
+    "iou": 0.908
+   },
+   "Traînée du racleur": {
+    "precision": 0.182,
+    "rappel": 0.104,
+    "f1": 0.133,
+    "iou": 0.071
+   },
+   "Étalement incomplet": {
+    "precision": 0.806,
+    "rappel": 0.792,
+    "f1": 0.799,
+    "iou": 0.665
+   },
+   "Pièce qui dépasse": {
+    "precision": 0.887,
+    "rappel": 0.717,
+    "f1": 0.793,
+    "iou": 0.657
+   },
+   "Débris": {
+    "precision": 0.47,
+    "rappel": 0.454,
+    "f1": 0.462,
+    "iou": 0.301
+   },
+   "Suie": {
+    "precision": 0.691,
+    "rappel": 0.799,
+    "f1": 0.741,
+    "iou": 0.589
+   }
+  }
+ },
+ "tours": [
+  {
+   "tour": 1,
+   "prudence": 0.0,
+   "f1_moyen_reglage": 0.562,
+   "iteration_gardee": 1750,
+   "duree_s": 671,
+   "courbe": [
+    {
+     "iteration": 250,
+     "perte": 2.3308,
+     "f1_reglage": 0.2726
+    },
+    {
+     "iteration": 500,
+     "perte": 1.2781,
+     "f1_reglage": 0.4141
+    },
+    {
+     "iteration": 750,
+     "perte": 0.9954,
+     "f1_reglage": 0.433
+    },
+    {
+     "iteration": 1000,
+     "perte": 0.8736,
+     "f1_reglage": 0.4351
+    },
+    {
+     "iteration": 1250,
+     "perte": 0.7969,
+     "f1_reglage": 0.4276
+    },
+    {
+     "iteration": 1500,
+     "perte": 0.7298,
+     "f1_reglage": 0.4219
+    },
+    {
+     "iteration": 1750,
+     "perte": 0.6721,
+     "f1_reglage": 0.5606
+    },
+    {
+     "iteration": 2000,
+     "perte": 0.6229,
+     "f1_reglage": 0.5199
+    },
+    {
+     "iteration": 2250,
+     "perte": 0.5797,
+     "f1_reglage": 0.5562
+    },
+    {
+     "iteration": 2500,
+     "perte": 0.5623,
+     "f1_reglage": 0.526
+    },
+    {
+     "iteration": 2750,
+     "perte": 0.5376,
+     "f1_reglage": 0.4684
+    },
+    {
+     "iteration": 3000,
+     "perte": 0.5248,
+     "f1_reglage": 0.4926
+    }
+   ],
+   "confusion_reglage": [
+    [
+     13585721,
+     145704,
+     30411,
+     225594,
+     7494,
+     649,
+     161108
+    ],
+    [
+     57426,
+     4515626,
+     5,
+     343,
+     34672,
+     955,
+     2097
+    ],
+    [
+     44199,
+     6654,
+     14448,
+     1192,
+     100,
+     64,
+     2399
+    ],
+    [
+     83553,
+     128,
+     15,
+     291255,
+     4975,
+     9968,
+     911
+    ],
+    [
+     12294,
+     208265,
+     0,
+     31411,
+     667355,
+     42,
+     6
+    ],
+    [
+     380,
+     21636,
+     207,
+     0,
+     54,
+     36642,
+     18463
+    ],
+    [
+     467702,
+     1228,
+     1749,
+     865,
+     23,
+     4252,
+     919718
+    ]
+   ]
+  },
+  {
+   "tour": 2,
+   "prudence": 0.5,
+   "f1_moyen_reglage": 0.35,
+   "iteration_gardee": 1250,
+   "duree_s": 670,
+   "courbe": [
+    {
+     "iteration": 250,
+     "perte": 2.1502,
+     "f1_reglage": 0.1061
+    },
+    {
+     "iteration": 500,
+     "perte": 1.1774,
+     "f1_reglage": 0.284
+    },
+    {
+     "iteration": 750,
+     "perte": 0.9596,
+     "f1_reglage": 0.3014
+    },
+    {
+     "iteration": 1000,
+     "perte": 0.8293,
+     "f1_reglage": 0.2597
+    },
+    {
+     "iteration": 1250,
+     "perte": 0.7585,
+     "f1_reglage": 0.3499
+    },
+    {
+     "iteration": 1500,
+     "perte": 0.7151,
+     "f1_reglage": 0.2879
+    },
+    {
+     "iteration": 1750,
+     "perte": 0.6643,
+     "f1_reglage": 0.3497
+    },
+    {
+     "iteration": 2000,
+     "perte": 0.612,
+     "f1_reglage": 0.3096
+    },
+    {
+     "iteration": 2250,
+     "perte": 0.5563,
+     "f1_reglage": 0.3142
+    },
+    {
+     "iteration": 2500,
+     "perte": 0.5353,
+     "f1_reglage": 0.3243
+    },
+    {
+     "iteration": 2750,
+     "perte": 0.5127,
+     "f1_reglage": 0.3337
+    },
+    {
+     "iteration": 3000,
+     "perte": 0.527,
+     "f1_reglage": 0.3264
+    }
+   ],
+   "confusion_reglage": [
+    [
+     16740710,
+     26164,
+     0,
+     19567,
+     103,
+     15417,
+     424936
+    ],
+    [
+     141709,
+     2931033,
+     0,
+     0,
+     665,
+     10436,
+     3912
+    ],
+    [
+     92677,
+     2561,
+     0,
+     534,
+     31,
+     446,
+     22496
+    ],
+    [
+     12452,
+     1880,
+     0,
+     22699,
+     2096,
+     2417,
+     4904
+    ],
+    [
+     2365,
+     2928,
+     0,
+     6,
+     9713,
+     390,
+     70
+    ],
+    [
+     19260,
+     3506,
+     0,
+     0,
+     4,
+     12229,
+     14169
+    ],
+    [
+     71668,
+     1787,
+     0,
+     741,
+     20,
+     29798,
+     973911
+    ]
+   ]
+  },
+  {
+   "tour": 3,
+   "prudence": 0.0,
+   "f1_moyen_reglage": 0.488,
+   "iteration_gardee": 1250,
+   "duree_s": 670,
+   "courbe": [
+    {
+     "iteration": 250,
+     "perte": 2.1315,
+     "f1_reglage": 0.3671
+    },
+    {
+     "iteration": 500,
+     "perte": 1.2509,
+     "f1_reglage": 0.3589
+    },
+    {
+     "iteration": 750,
+     "perte": 1.0134,
+     "f1_reglage": 0.4103
+    },
+    {
+     "iteration": 1000,
+     "perte": 0.9243,
+     "f1_reglage": 0.3695
+    },
+    {
+     "iteration": 1250,
+     "perte": 0.8018,
+     "f1_reglage": 0.4888
+    },
+    {
+     "iteration": 1500,
+     "perte": 0.7521,
+     "f1_reglage": 0.4256
+    },
+    {
+     "iteration": 1750,
+     "perte": 0.7153,
+     "f1_reglage": 0.4462
+    },
+    {
+     "iteration": 2000,
+     "perte": 0.6714,
+     "f1_reglage": 0.418
+    },
+    {
+     "iteration": 2250,
+     "perte": 0.6151,
+     "f1_reglage": 0.4414
+    },
+    {
+     "iteration": 2500,
+     "perte": 0.5938,
+     "f1_reglage": 0.4734
+    },
+    {
+     "iteration": 2750,
+     "perte": 0.5697,
+     "f1_reglage": 0.4703
+    },
+    {
+     "iteration": 3000,
+     "perte": 0.5628,
+     "f1_reglage": 0.466
+    }
+   ],
+   "confusion_reglage": [
+    [
+     15107532,
+     217846,
+     0,
+     109165,
+     568,
+     16077,
+     389355
+    ],
+    [
+     20408,
+     4147507,
+     0,
+     212,
+     17893,
+     49055,
+     6713
+    ],
+    [
+     19775,
+     2048,
+     0,
+     0,
+     1,
+     149,
+     796
+    ],
+    [
+     109985,
+     4312,
+     0,
+     345363,
+     16302,
+     0,
+     2557
+    ],
+    [
+     400,
+     7787,
+     0,
+     40,
+     46230,
+     639,
+     19
+    ],
+    [
+     62965,
+     12701,
+     0,
+     6572,
+     1055,
+     154635,
+     80410
+    ],
+    [
+     39665,
+     203,
+     0,
+     1283,
+     0,
+     30490,
+     591298
+    ]
+   ]
+  },
+  {
+   "tour": 4,
+   "prudence": 0.0,
+   "f1_moyen_reglage": 0.515,
+   "iteration_gardee": 2750,
+   "duree_s": 666,
+   "courbe": [
+    {
+     "iteration": 250,
+     "perte": 2.1535,
+     "f1_reglage": 0.33
+    },
+    {
+     "iteration": 500,
+     "perte": 1.3338,
+     "f1_reglage": 0.4063
+    },
+    {
+     "iteration": 750,
+     "perte": 1.036,
+     "f1_reglage": 0.4142
+    },
+    {
+     "iteration": 1000,
+     "perte": 0.9575,
+     "f1_reglage": 0.4364
+    },
+    {
+     "iteration": 1250,
+     "perte": 0.8598,
+     "f1_reglage": 0.4483
+    },
+    {
+     "iteration": 1500,
+     "perte": 0.7919,
+     "f1_reglage": 0.4591
+    },
+    {
+     "iteration": 1750,
+     "perte": 0.7133,
+     "f1_reglage": 0.4818
+    },
+    {
+     "iteration": 2000,
+     "perte": 0.6909,
+     "f1_reglage": 0.4989
+    },
+    {
+     "iteration": 2250,
+     "perte": 0.6293,
+     "f1_reglage": 0.501
+    },
+    {
+     "iteration": 2500,
+     "perte": 0.6273,
+     "f1_reglage": 0.5145
+    },
+    {
+     "iteration": 2750,
+     "perte": 0.624,
+     "f1_reglage": 0.5157
+    },
+    {
+     "iteration": 3000,
+     "perte": 0.6139,
+     "f1_reglage": 0.5114
+    }
+   ],
+   "confusion_reglage": [
+    [
+     14985916,
+     111351,
+     68567,
+     138590,
+     207,
+     14733,
+     82983
+    ],
+    [
+     18880,
+     898775,
+     3,
+     1475,
+     1580,
+     21111,
+     1210
+    ],
+    [
+     21282,
+     1856,
+     10062,
+     0,
+     2,
+     89,
+     647
+    ],
+    [
+     195828,
+     1019,
+     514,
+     1329763,
+     10854,
+     0,
+     91
+    ],
+    [
+     498,
+     1078,
+     2,
+     2614,
+     19407,
+     107,
+     23
+    ],
+    [
+     11056,
+     8140,
+     72,
+     8,
+     58,
+     15823,
+     5647
+    ],
+    [
+     76021,
+     754,
+     881,
+     3733,
+     10,
+     10462,
+     289707
+    ]
+   ]
+  },
+  {
+   "tour": 5,
+   "prudence": 0.25,
+   "f1_moyen_reglage": 0.455,
+   "iteration_gardee": 2500,
+   "duree_s": 666,
+   "courbe": [
+    {
+     "iteration": 250,
+     "perte": 2.1034,
+     "f1_reglage": 0.3991
+    },
+    {
+     "iteration": 500,
+     "perte": 1.3497,
+     "f1_reglage": 0.3567
+    },
+    {
+     "iteration": 750,
+     "perte": 1.1241,
+     "f1_reglage": 0.4116
+    },
+    {
+     "iteration": 1000,
+     "perte": 0.9924,
+     "f1_reglage": 0.3972
+    },
+    {
+     "iteration": 1250,
+     "perte": 0.8732,
+     "f1_reglage": 0.3746
+    },
+    {
+     "iteration": 1500,
+     "perte": 0.8299,
+     "f1_reglage": 0.3377
+    },
+    {
+     "iteration": 1750,
+     "perte": 0.7761,
+     "f1_reglage": 0.3835
+    },
+    {
+     "iteration": 2000,
+     "perte": 0.7108,
+     "f1_reglage": 0.3177
+    },
+    {
+     "iteration": 2250,
+     "perte": 0.6651,
+     "f1_reglage": 0.4411
+    },
+    {
+     "iteration": 2500,
+     "perte": 0.6574,
+     "f1_reglage": 0.4472
+    },
+    {
+     "iteration": 2750,
+     "perte": 0.6152,
+     "f1_reglage": 0.4425
+    },
+    {
+     "iteration": 3000,
+     "perte": 0.6134,
+     "f1_reglage": 0.4389
+    }
+   ],
+   "confusion_reglage": [
+    [
+     18389422,
+     120285,
+     19840,
+     140135,
+     154,
+     7518,
+     142778
+    ],
+    [
+     25224,
+     1025069,
+     0,
+     479,
+     381,
+     18008,
+     1441
+    ],
+    [
+     14002,
+     535,
+     2861,
+     0,
+     0,
+     0,
+     56
+    ],
+    [
+     292559,
+     2432,
+     373,
+     956677,
+     1301,
+     3415,
+     9985
+    ],
+    [
+     5412,
+     15415,
+     0,
+     19403,
+     49166,
+     1625,
+     417
+    ],
+    [
+     466,
+     574,
+     0,
+     0,
+     0,
+     4133,
+     854
+    ],
+    [
+     22726,
+     3872,
+     15,
+     4324,
+     1,
+     3230,
+     315934
+    ]
+   ]
+  }
+ ]
+}

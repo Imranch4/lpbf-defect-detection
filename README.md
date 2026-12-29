@@ -15,7 +15,7 @@ En fusion laser sur lit de poudre (LPBF), une pièce métallique se construit co
 - [x] 4. Prétraitement ([choix](docs/04_preparation.md))
 - [x] 5. Validation croisée par couche ([répartition](docs/05_validation.md))
 - [x] 6. Méthodes simples ([résultats provisoires](docs/06_methodes_simples.md))
-- [ ] 7. U-Net léger
+- [x] 7. U-Net léger ([résultats provisoires](docs/07_unet.md))
 - [ ] 8. Évaluation
 - [ ] 9. Indicateurs par couche
 - [ ] 10. Tableau de bord
