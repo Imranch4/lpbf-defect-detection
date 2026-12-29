@@ -92,4 +92,13 @@ Si un objectif n'est pas atteint, le résultat sera publié tel quel, avec une e
 
 ## Modifications
 
-Aucune.
+Aucune règle n'a été modifiée.
+
+Précisions ajoutées à l'évaluation finale, **avant** de calculer les scores de test, sur des points laissés ouverts :
+
+- **Part de défauts trouvés** : calculée sur l'ensemble des défauts des 20 couches.
+- **Surface des fausses alertes** : pixels signalés à tort divisés par les pixels annotés, sur l'ensemble des 20 couches.
+- **Bootstrap** : 10 000 tirages.
+- **Temps** : de la lecture des photos au masque final, médiane sur 3 couches, sans autre calcul en cours. Le chargement du modèle n'est pas compté.
+- **Analyse de 20 erreurs du U-Net** : les 10 plus grands défauts manqués et les 10 plus grandes fausses alertes, avec 2 erreurs de chaque type par couche au plus.
+- **Otsu** : ses alertes n'ont pas de nom, elles sont comptées comme une seule classe.
