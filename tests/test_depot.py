@@ -4,8 +4,18 @@ from pathlib import Path
 
 import pytest
 
+from preparer_demo import COUCHES_DEMO
+
 RACINE = Path(__file__).resolve().parent.parent
 TAILLE_MAX_MO = 5
+# Seules données publiées : les couches de la démonstration, nommées une par une.
+DEMO = {f"demo/{d}/{n:04d}.npz" for d in ("couches", "predictions/unet") for n in COUCHES_DEMO}
+TAILLE_MAX_DEMO_MO = 7
+
+
+def fichiers_suivis() -> list[str]:
+    r = subprocess.run(["git", "ls-files", "-z"], cwd=RACINE, capture_output=True, text=True, encoding="utf-8", check=True)
+    return [f for f in r.stdout.split("\0") if f and (RACINE / f).is_file()]
 
 
 def est_ignore(chemin: str) -> bool:
@@ -31,8 +41,10 @@ def test_fichier_autorise(chemin):
 
 
 def test_aucun_fichier_lourd():
-    suivis = subprocess.run(
-        ["git", "ls-files", "-z"], cwd=RACINE, capture_output=True, text=True, encoding="utf-8", check=True
-    ).stdout.split("\0")
-    lourds = [f for f in suivis if f and (RACINE / f).is_file() and (RACINE / f).stat().st_size > TAILLE_MAX_MO * 1e6]
-    assert not lourds, f"Fichiers de plus de {TAILLE_MAX_MO} Mo : {lourds}"
+    lourds = [f for f in fichiers_suivis()
+              if (RACINE / f).stat().st_size > (TAILLE_MAX_DEMO_MO if f in DEMO else TAILLE_MAX_MO) * 1e6]
+    assert not lourds, f"Fichiers trop lourds : {lourds}"
+
+
+def test_seules_donnees_publiees_celles_de_la_demo():
+    assert {f for f in fichiers_suivis() if f.endswith((".npz", ".npy", ".tif", ".tiff"))} == DEMO

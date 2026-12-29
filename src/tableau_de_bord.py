@@ -62,6 +62,8 @@ def barre_laterale(couches: list[int], scores: dict[int, dict]):
     with st.sidebar:
         st.header("Réglages")
         ordre = sorted(couches, key=lambda n: -scores.get(n, {}).get("U-Net", {}).get("score_risque", -1))
+        if len(couches) < len(scores):
+            st.caption(f"Démonstration : {len(couches)} couches sur {len(scores)}, choisies pour montrer des réussites et des échecs.")
         numero = st.selectbox("Couche, du score le plus haut au plus bas", ordre, key="couche",
                               format_func=lambda n: f"Couche {n} (score {nombre(scores[n]['U-Net']['score_risque'], 0)})" if n in scores else f"Couche {n}")
         photo = PHOTOS[st.radio("Photo", PHOTOS, key="photo", help="La machine prend deux photos par couche : après la fusion au laser, puis après l'étalement de la poudre suivante.")]
@@ -163,10 +165,10 @@ def onglet_couche(couche, numero: int, photo: int, classes: list[int], combien: 
     st.caption("Vos décisions restent sur cette page : elles disparaissent si vous la fermez. Téléchargez le tableau pour les garder.")
 
 
-def onglet_toutes(couches: list[int], scores: dict[int, dict], avec_annotation: bool) -> None:
+def onglet_toutes(scores: dict[int, dict], avec_annotation: bool) -> None:
     st.markdown("Les couches sont triées par score de risque du U-Net. Elles **ne se suivent pas** et viennent de pièces différentes : ce n'est pas une évolution dans le temps.")
     lignes = []
-    for n in sorted((n for n in couches if n in scores), key=lambda n: -scores[n]["U-Net"]["score_risque"]):
+    for n in sorted(scores, key=lambda n: -scores[n]["U-Net"]["score_risque"]):
         u, a = scores[n]["U-Net"], scores[n]["Annotation"]
         ligne = {"Couche": n, "Score du U-Net": u["score_risque"]}
         if avec_annotation:
@@ -208,7 +210,7 @@ def main() -> None:
     with une:
         onglet_couche(couche_en_memoire(str(dossier_donnees()), numero), numero, photo, classes, combien, avec_annotation)
     with toutes:
-        onglet_toutes(couches, scores, avec_annotation)
+        onglet_toutes(scores, avec_annotation)
     with aide:
         onglet_aide()
     st.divider()
