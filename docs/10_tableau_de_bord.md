@@ -12,7 +12,7 @@ Il aide un ingénieur à choisir la couche à regarder d'abord, puis les zones �
 
 La page s'ouvre dans le navigateur. Pour l'arrêter : `Ctrl + C` dans le terminal.
 
-Il faut avant tout avoir préparé les images (`python src/preparer.py`) et rangé les prédictions du U-Net dans `data/processed/predictions/unet/` (voir [07_unet.md](07_unet.md)). Sans elles, la page l'indique au lieu de s'afficher vide.
+Sans rien télécharger, la page montre les [5 couches de démonstration](../demo/README.md). Pour voir les 20 couches, il faut préparer les images (`python src/preparer.py`) et ranger les prédictions du U-Net dans `data/processed/predictions/unet/` (voir [07_unet.md](07_unet.md)).
 
 ## Ce qu'on y trouve
 
@@ -20,7 +20,7 @@ Il faut avant tout avoir préparé les images (`python src/preparer.py`) et rang
 |---|---|
 | Une couche | Les indicateurs, la photo, l'annotation des experts et la prédiction du U-Net côte à côte |
 | Zones à vérifier | Les zones triées par priorité, en gros plan, avec une décision et une remarque à saisir |
-| Toutes les couches | Le classement par score de risque |
+| Toutes les couches | Le classement des 20 couches par score de risque |
 | Aide et limites | Ce que le U-Net fait mal, avec les chiffres mesurés |
 
 - **Priorité d'une zone** : ses points, soit gravité × taille × position ([définition](09_indicateurs.md)).
@@ -38,8 +38,9 @@ Il faut avant tout avoir préparé les images (`python src/preparer.py`) et rang
 
 - Les indicateurs, les défauts trouvés et les fausses alertes affichés sont identiques à ceux des étapes précédentes, pour les 20 couches.
 - Des tests automatiques ouvrent la page avec des couches inventées. Ils vérifient l'affichage, la conservation des décisions et le message en l'absence de données.
+- D'autres tests relisent les 5 couches de démonstration et retrouvent les chiffres publiés.
 
 ## Limites
 
 - Les décisions ne sont pas enregistrées sur le disque : il faut télécharger le tableau avant de fermer la page.
-- La page fonctionne en local. Elle n'est pas en ligne, car les conditions de réutilisation des images ne sont pas précisées dans le jeu de données.
+- La démonstration ne contient que 5 couches sur 20. Le jeu de données n'indique pas de licence : le nombre d'images publiées reste donc limité, et elles seront retirées si leurs auteurs le demandent.

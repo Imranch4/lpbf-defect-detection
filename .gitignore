@@ -12,6 +12,8 @@ data/*
 *.npy
 *.npz
 *.zip
+# Exception : les 5 couches de la démonstration en ligne.
+!demo/**/*.npz
 
 # ---------- Modèles entraînés ----------
 models/

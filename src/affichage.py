@@ -9,6 +9,7 @@ import numpy as np
 from donnees import NON_ANNOTE, RACINE
 from indicateurs import Zone, indicateurs, lister_zones, points
 from preparer import lire_prete
+from preparer_demo import DEMO
 from regles import CLASSES_MODELE, PART_JUSTE_MIN, juger
 
 # Une couleur par classe signalée ; la poudre et la pièce gardent leur gris.
@@ -32,8 +33,11 @@ class CoucheAffichee(NamedTuple):
 
 
 def dossier_donnees() -> Path:
-    """data/processed, sauf si la variable LPBF_DONNEES indique un autre dossier."""
-    return Path(os.environ.get("LPBF_DONNEES", RACINE / "data" / "processed"))
+    """data/processed si les couches y sont, sinon les 5 couches de demo/. La variable LPBF_DONNEES passe avant."""
+    if "LPBF_DONNEES" in os.environ:
+        return Path(os.environ["LPBF_DONNEES"])
+    completes = RACINE / "data" / "processed"
+    return completes if any(completes.glob("predictions/unet/*.npz")) else DEMO
 
 
 def couches_disponibles() -> list[int]:

@@ -1,6 +1,6 @@
 # Données
 
-Les images ne sont pas publiées dans ce dépôt. Elles se téléchargent gratuitement, avec un compte Globus :
+Le jeu complet n'est pas publié dans ce dépôt, qui contient seulement [5 couches de démonstration](../demo/README.md). Il se télécharge gratuitement, avec un compte Globus :
 
 - **Jeu de données** : *Layer-wise Imaging Dataset from Powder Bed Additive Manufacturing Processes for Machine Learning Applications (Peregrine v2021-03)*
 - **Producteur** : Oak Ridge National Laboratory (États-Unis)

@@ -76,17 +76,19 @@ flowchart LR
 
 ## Relancer le projet (Windows)
 
-Il faut Python 3.13. Les tests fonctionnent sans les images.
+Il faut Python 3.13. Le tableau de bord s'ouvre tout de suite avec [5 couches de démonstration](demo/README.md) :
 
 ```powershell
 py -3.13 -m venv .venv
-.venv\Scripts\python -m pip install -r requirements.txt -r requirements-unet.txt
-.venv\Scripts\python -m pytest -q
+.venv\Scripts\python -m pip install -r requirements.txt
+.venv\Scripts\python -m streamlit run src\tableau_de_bord.py
 ```
 
-Avec les images, à télécharger à part ([mode d'emploi](data/README.md)) :
+Pour tout refaire, il faut télécharger les 20 couches ([mode d'emploi](data/README.md)), puis lancer :
 
 ```powershell
+.venv\Scripts\python -m pip install -r requirements-unet.txt
+.venv\Scripts\python -m pytest -q                      # tests
 .venv\Scripts\python src\preparer.py                    # normalise les 20 couches
 .venv\Scripts\python src\entrainer_simples.py regler    # Otsu et Random Forest
 .venv\Scripts\python src\entrainer_simples.py predire
