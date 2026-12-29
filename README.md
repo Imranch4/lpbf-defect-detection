@@ -12,7 +12,7 @@ En fusion laser sur lit de poudre (LPBF), une pièce métallique se construit co
 - [x] 1. Comprendre le procédé ([synthèse](docs/01_comprendre_lpbf.md))
 - [x] 2. Explorer les données ([résultats](docs/02_exploration.md))
 - [x] 3. Cahier des charges ([règles](docs/03_cahier_des_charges.md))
-- [ ] 4. Prétraitement
+- [x] 4. Prétraitement ([choix](docs/04_preparation.md))
 - [ ] 5. Validation croisée par couche
 - [ ] 6. Méthodes simples
 - [ ] 7. U-Net léger
