@@ -17,7 +17,7 @@ En fusion laser sur lit de poudre (LPBF), une pièce métallique se construit co
 - [x] 6. Méthodes simples ([résultats provisoires](docs/06_methodes_simples.md))
 - [x] 7. U-Net léger ([résultats provisoires](docs/07_unet.md))
 - [x] 8. Évaluation finale ([résultats](docs/08_evaluation.md))
-- [ ] 9. Indicateurs par couche
+- [x] 9. Indicateurs par couche ([définitions et résultats](docs/09_indicateurs.md))
 - [ ] 10. Tableau de bord
 - [ ] 11. Documentation
 
