@@ -1,4 +1,5 @@
 """Ce que le tableau de bord montre : couche chargée, images colorées, zones numérotées."""
+import math
 import os
 from pathlib import Path
 from typing import NamedTuple
@@ -122,11 +123,16 @@ def vue_zone(photo: np.ndarray, masque: np.ndarray | None, zone: Zone, classes: 
     return image
 
 
+def arrondir(valeur: float, decimales: int = 1) -> float:
+    """Arrondi habituel : 396,45 donne 396,5 (la fonction round de Python donne 396,4)."""
+    return math.floor(valeur * 10**decimales + 0.5) / 10**decimales
+
+
 def decrire_zone(zone: Zone) -> dict:
     """Une ligne lisible par un humain. Positions en cm depuis le coin haut gauche de l'image."""
     haut, bas, gauche, droite = zone.cadre
     return {
-        "Type": CLASSES_MODELE[zone.classe], "Surface (mm²)": round(zone.surface_mm2, 1), "Points": points(zone),
+        "Type": CLASSES_MODELE[zone.classe], "Surface (mm²)": arrondir(zone.surface_mm2), "Points": points(zone),
         "Près d'une pièce": "Oui" if zone.pres_d_une_piece else "Non",
         "Depuis la gauche (cm)": round((gauche + droite) / 200, 1), "Depuis le haut (cm)": round((haut + bas) / 200, 1),
     }

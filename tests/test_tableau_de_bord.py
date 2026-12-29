@@ -57,6 +57,12 @@ def test_images_colorees(donnees):
     assert affichage.vue_zone(couche.photos[0], None, couche.zones[0], cote=200).shape == (200, 200, 3)
 
 
+def test_meme_arrondi_partout():
+    assert affichage.arrondir(396.45) == 396.5 and affichage.arrondir(76.5, 0) == 77
+    zone = affichage.Zone(4, 396.45, True, (0, 10, 0, 10))
+    assert affichage.decrire_zone(zone)["Surface (mm²)"] == 396.5
+
+
 def test_page_affiche_les_indicateurs_et_les_zones(donnees):
     page = ouvrir()
     assert page.selectbox(key="couche").value == 13  # le score le plus haut d'abord
