@@ -1,0 +1,343 @@
+{
+ "defauts_manques": [
+  {
+   "couche": 13,
+   "classe": "Étalement incomplet",
+   "surface_px": 41573,
+   "part": 0.054,
+   "cadre": [
+    0,
+    51,
+    695,
+    2323
+   ],
+   "autre_avis_%": {
+    "Poudre": 93,
+    "Pièce": 2,
+    "Traînée du racleur": 3,
+    "Étalement incomplet": 2,
+    "Pièce qui dépasse": 0
+   }
+  },
+  {
+   "couche": 33,
+   "classe": "Traînée du racleur",
+   "surface_px": 18948,
+   "part": 0.001,
+   "cadre": [
+    1174,
+    1271,
+    12,
+    1186
+   ],
+   "autre_avis_%": {
+    "Poudre": 32,
+    "Débris": 0,
+    "Suie": 68
+   }
+  },
+  {
+   "couche": 33,
+   "classe": "Traînée du racleur",
+   "surface_px": 13334,
+   "part": 0.0,
+   "cadre": [
+    545,
+    606,
+    186,
+    1190
+   ],
+   "autre_avis_%": {
+    "Poudre": 83,
+    "Suie": 17
+   }
+  },
+  {
+   "couche": 6,
+   "classe": "Débris",
+   "surface_px": 12924,
+   "part": 0.087,
+   "cadre": [
+    727,
+    868,
+    1490,
+    1587
+   ],
+   "autre_avis_%": {
+    "Poudre": 36,
+    "Pièce": 27,
+    "Débris": 9,
+    "Suie": 28
+   }
+  },
+  {
+   "couche": 6,
+   "classe": "Débris",
+   "surface_px": 12919,
+   "part": 0.15,
+   "cadre": [
+    1460,
+    1600,
+    721,
+    837
+   ],
+   "autre_avis_%": {
+    "Poudre": 1,
+    "Pièce": 0,
+    "Débris": 15,
+    "Suie": 84
+   }
+  },
+  {
+   "couche": 22,
+   "classe": "Traînée du racleur",
+   "surface_px": 8707,
+   "part": 0.0,
+   "cadre": [
+    27,
+    43,
+    1241,
+    2325
+   ],
+   "autre_avis_%": {
+    "Poudre": 100,
+    "Pièce": 0
+   }
+  },
+  {
+   "couche": 13,
+   "classe": "Débris",
+   "surface_px": 8025,
+   "part": 0.125,
+   "cadre": [
+    1716,
+    1797,
+    113,
+    389
+   ],
+   "autre_avis_%": {
+    "Poudre": 38,
+    "Pièce": 1,
+    "Traînée du racleur": 7,
+    "Débris": 6,
+    "Suie": 49
+   }
+  },
+  {
+   "couche": 22,
+   "classe": "Traînée du racleur",
+   "surface_px": 7153,
+   "part": 0.0,
+   "cadre": [
+    29,
+    43,
+    84,
+    1065
+   ],
+   "autre_avis_%": {
+    "Poudre": 100
+   }
+  },
+  {
+   "couche": 216,
+   "classe": "Traînée du racleur",
+   "surface_px": 5431,
+   "part": 0.036,
+   "cadre": [
+    156,
+    164,
+    9,
+    1363
+   ],
+   "autre_avis_%": {
+    "Poudre": 91,
+    "Pièce": 5,
+    "Traînée du racleur": 4,
+    "Pièce qui dépasse": 0
+   }
+  },
+  {
+   "couche": 14,
+   "classe": "Traînée du racleur",
+   "surface_px": 4369,
+   "part": 0.176,
+   "cadre": [
+    105,
+    117,
+    150,
+    1425
+   ],
+   "autre_avis_%": {
+    "Poudre": 80,
+    "Pièce": 3,
+    "Traînée du racleur": 18
+   }
+  }
+ ],
+ "fausses_alertes": [
+  {
+   "couche": 17,
+   "classe": "Pièce qui dépasse",
+   "surface_px": 171752,
+   "part": 0.002,
+   "cadre": [
+    0,
+    426,
+    829,
+    2325
+   ],
+   "autre_avis_%": {
+    "Poudre": 100,
+    "Traînée du racleur": 0
+   }
+  },
+  {
+   "couche": 33,
+   "classe": "Débris",
+   "surface_px": 126468,
+   "part": 0.061,
+   "cadre": [
+    1165,
+    1690,
+    1060,
+    1453
+   ],
+   "autre_avis_%": {
+    "Poudre": 23,
+    "Pièce": 5,
+    "Traînée du racleur": 0,
+    "Pièce qui dépasse": 1,
+    "Suie": 71
+   }
+  },
+  {
+   "couche": 17,
+   "classe": "Pièce qui dépasse",
+   "surface_px": 66100,
+   "part": 0.001,
+   "cadre": [
+    0,
+    279,
+    0,
+    807
+   ],
+   "autre_avis_%": {
+    "Poudre": 100
+   }
+  },
+  {
+   "couche": 33,
+   "classe": "Étalement incomplet",
+   "surface_px": 60459,
+   "part": 0.137,
+   "cadre": [
+    0,
+    170,
+    137,
+    790
+   ],
+   "autre_avis_%": {
+    "Poudre": 91,
+    "Étalement incomplet": 9
+   }
+  },
+  {
+   "couche": 6,
+   "classe": "Étalement incomplet",
+   "surface_px": 57760,
+   "part": 0.0,
+   "cadre": [
+    599,
+    1698,
+    1,
+    237
+   ],
+   "autre_avis_%": {
+    "Poudre": 47,
+    "Suie": 53
+   }
+  },
+  {
+   "couche": 18,
+   "classe": "Étalement incomplet",
+   "surface_px": 38821,
+   "part": 0.0,
+   "cadre": [
+    0,
+    129,
+    1,
+    2324
+   ],
+   "autre_avis_%": {
+    "Poudre": 100
+   }
+  },
+  {
+   "couche": 4,
+   "classe": "Étalement incomplet",
+   "surface_px": 37002,
+   "part": 0.0,
+   "cadre": [
+    0,
+    144,
+    1,
+    2099
+   ],
+   "autre_avis_%": {
+    "Poudre": 100,
+    "Pièce qui dépasse": 0
+   }
+  },
+  {
+   "couche": 14,
+   "classe": "Étalement incomplet",
+   "surface_px": 26795,
+   "part": 0.0,
+   "cadre": [
+    0,
+    104,
+    1,
+    2325
+   ],
+   "autre_avis_%": {
+    "Poudre": 99,
+    "Pièce": 1,
+    "Pièce qui dépasse": 0
+   }
+  },
+  {
+   "couche": 216,
+   "classe": "Étalement incomplet",
+   "surface_px": 18092,
+   "part": 0.019,
+   "cadre": [
+    0,
+    85,
+    1310,
+    2325
+   ],
+   "autre_avis_%": {
+    "Poudre": 100,
+    "Pièce qui dépasse": 0
+   }
+  },
+  {
+   "couche": 12,
+   "classe": "Étalement incomplet",
+   "surface_px": 17678,
+   "part": 0.031,
+   "cadre": [
+    1512,
+    1786,
+    0,
+    140
+   ],
+   "autre_avis_%": {
+    "Poudre": 99,
+    "Pièce": 0,
+    "Pièce qui dépasse": 0,
+    "Suie": 1
+   }
+  }
+ ]
+}

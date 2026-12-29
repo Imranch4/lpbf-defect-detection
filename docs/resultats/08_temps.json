@@ -1,0 +1,27 @@
+{
+ "machine": "PC portable, processeur Intel Core i5-13420H, sans carte graphique",
+ "batterie": {
+  "mediane_s": {
+   "Otsu": 0.9,
+   "Random Forest": 62.7,
+   "U-Net": 77.8
+  },
+  "secondes": {
+   "Otsu": {
+    "4": 0.9,
+    "12": 0.9,
+    "216": 0.7
+   },
+   "Random Forest": {
+    "4": 59.0,
+    "12": 63.0,
+    "216": 62.7
+   },
+   "U-Net": {
+    "4": 77.8,
+    "12": 71.7,
+    "216": 78.7
+   }
+  }
+ }
+}

@@ -1,0 +1,686 @@
+{
+ "couches": 20,
+ "groupes": 14,
+ "tirages": 10000,
+ "methodes": {
+  "Otsu": {
+   "defaut_ou_non": {
+    "precision": 0.09,
+    "rappel": 0.344,
+    "f1": 0.143,
+    "iou": 0.077
+   },
+   "par_surface_min": {
+    "50": {
+     "defauts": 736,
+     "trouves": 378,
+     "alertes": 1352,
+     "fausses_alertes": 1112,
+     "part_trouves": 0.514,
+     "part_trouves_95%": [
+      0.211,
+      0.775
+     ],
+     "fausses_alertes_mediane": 51.0,
+     "fausses_alertes_moyenne": 55.6,
+     "fausses_alertes_min_max": [
+      1,
+      154
+     ],
+     "part_surface_fausse": 0.1775,
+     "par_classe": {
+      "Traînée du racleur": {
+       "defauts": 94,
+       "trouves": 34
+      },
+      "Étalement incomplet": {
+       "defauts": 13,
+       "trouves": 9
+      },
+      "Pièce qui dépasse": {
+       "defauts": 408,
+       "trouves": 143
+      },
+      "Débris": {
+       "defauts": 221,
+       "trouves": 192
+      }
+     }
+    },
+    "100": {
+     "defauts": 525,
+     "trouves": 306,
+     "alertes": 994,
+     "fausses_alertes": 800,
+     "part_trouves": 0.583,
+     "part_trouves_95%": [
+      0.253,
+      0.795
+     ],
+     "fausses_alertes_mediane": 33.5,
+     "fausses_alertes_moyenne": 40.0,
+     "fausses_alertes_min_max": [
+      0,
+      107
+     ],
+     "part_surface_fausse": 0.1775,
+     "par_classe": {
+      "Traînée du racleur": {
+       "defauts": 92,
+       "trouves": 32
+      },
+      "Étalement incomplet": {
+       "defauts": 13,
+       "trouves": 9
+      },
+      "Pièce qui dépasse": {
+       "defauts": 225,
+       "trouves": 98
+      },
+      "Débris": {
+       "defauts": 195,
+       "trouves": 167
+      }
+     }
+    },
+    "200": {
+     "defauts": 397,
+     "trouves": 239,
+     "alertes": 704,
+     "fausses_alertes": 562,
+     "part_trouves": 0.602,
+     "part_trouves_95%": [
+      0.312,
+      0.772
+     ],
+     "fausses_alertes_mediane": 19.0,
+     "fausses_alertes_moyenne": 28.1,
+     "fausses_alertes_min_max": [
+      0,
+      87
+     ],
+     "part_surface_fausse": 0.1775,
+     "par_classe": {
+      "Traînée du racleur": {
+       "defauts": 90,
+       "trouves": 31
+      },
+      "Étalement incomplet": {
+       "defauts": 13,
+       "trouves": 9
+      },
+      "Pièce qui dépasse": {
+       "defauts": 127,
+       "trouves": 59
+      },
+      "Débris": {
+       "defauts": 167,
+       "trouves": 140
+      }
+     }
+    }
+   }
+  },
+  "Random Forest": {
+   "defaut_ou_non": {
+    "precision": 0.581,
+    "rappel": 0.42,
+    "f1": 0.488,
+    "iou": 0.322
+   },
+   "f1_moyen_defauts": 0.262,
+   "f1_moyen_defauts_95%": [
+    0.182,
+    0.39
+   ],
+   "f1_moyen_par_tour": [
+    0.379,
+    0.275,
+    0.254,
+    0.339,
+    0.268
+   ],
+   "par_classe": {
+    "Poudre": {
+     "precision": 0.957,
+     "rappel": 0.938,
+     "f1": 0.947,
+     "iou": 0.9
+    },
+    "Pièce": {
+     "precision": 0.887,
+     "rappel": 0.951,
+     "f1": 0.918,
+     "iou": 0.848
+    },
+    "Traînée du racleur": {
+     "precision": 0.131,
+     "rappel": 0.234,
+     "f1": 0.168,
+     "iou": 0.092
+    },
+    "Étalement incomplet": {
+     "precision": 0.378,
+     "rappel": 0.268,
+     "f1": 0.314,
+     "iou": 0.186
+    },
+    "Pièce qui dépasse": {
+     "precision": 0.541,
+     "rappel": 0.242,
+     "f1": 0.334,
+     "iou": 0.201
+    },
+    "Débris": {
+     "precision": 0.245,
+     "rappel": 0.217,
+     "f1": 0.23,
+     "iou": 0.13
+    },
+    "Suie": {
+     "precision": 0.546,
+     "rappel": 0.852,
+     "f1": 0.665,
+     "iou": 0.498
+    }
+   },
+   "confusion": [
+    [
+     76386109,
+     1489233,
+     371280,
+     676252,
+     65822,
+     143197,
+     2314707
+    ],
+    [
+     444974,
+     13271191,
+     8349,
+     20347,
+     99672,
+     40963,
+     68807
+    ],
+    [
+     133255,
+     13823,
+     61208,
+     13355,
+     444,
+     406,
+     39471
+    ],
+    [
+     2475032,
+     21766,
+     17153,
+     997427,
+     56786,
+     48344,
+     104075
+    ],
+    [
+     1452,
+     116610,
+     0,
+     711289,
+     267522,
+     6228,
+     2026
+    ],
+    [
+     61511,
+     48785,
+     1625,
+     52470,
+     3672,
+     106735,
+     216921
+    ],
+    [
+     300447,
+     5964,
+     6007,
+     169111,
+     928,
+     88965,
+     3296649
+    ]
+   ],
+   "par_surface_min": {
+    "50": {
+     "defauts": 736,
+     "trouves": 591,
+     "bien_nommes": 552,
+     "alertes": 2733,
+     "fausses_alertes": 1544,
+     "part_trouves": 0.803,
+     "part_trouves_95%": [
+      0.661,
+      0.928
+     ],
+     "part_bien_nommes": 0.75,
+     "fausses_alertes_mediane": 77.0,
+     "fausses_alertes_moyenne": 77.2,
+     "fausses_alertes_min_max": [
+      7,
+      179
+     ],
+     "part_surface_fausse": 0.0129,
+     "par_classe": {
+      "Traînée du racleur": {
+       "defauts": 94,
+       "trouves": 58,
+       "bien_nommes": 53
+      },
+      "Étalement incomplet": {
+       "defauts": 13,
+       "trouves": 9,
+       "bien_nommes": 8
+      },
+      "Pièce qui dépasse": {
+       "defauts": 408,
+       "trouves": 404,
+       "bien_nommes": 403
+      },
+      "Débris": {
+       "defauts": 221,
+       "trouves": 120,
+       "bien_nommes": 88
+      }
+     }
+    },
+    "100": {
+     "defauts": 525,
+     "trouves": 399,
+     "bien_nommes": 360,
+     "alertes": 1713,
+     "fausses_alertes": 920,
+     "part_trouves": 0.76,
+     "part_trouves_95%": [
+      0.63,
+      0.897
+     ],
+     "part_bien_nommes": 0.686,
+     "fausses_alertes_mediane": 39.0,
+     "fausses_alertes_moyenne": 46.0,
+     "fausses_alertes_min_max": [
+      3,
+      115
+     ],
+     "part_surface_fausse": 0.0129,
+     "par_classe": {
+      "Traînée du racleur": {
+       "defauts": 92,
+       "trouves": 58,
+       "bien_nommes": 53
+      },
+      "Étalement incomplet": {
+       "defauts": 13,
+       "trouves": 9,
+       "bien_nommes": 8
+      },
+      "Pièce qui dépasse": {
+       "defauts": 225,
+       "trouves": 224,
+       "bien_nommes": 223
+      },
+      "Débris": {
+       "defauts": 195,
+       "trouves": 108,
+       "bien_nommes": 76
+      }
+     }
+    },
+    "200": {
+     "defauts": 397,
+     "trouves": 286,
+     "bien_nommes": 250,
+     "alertes": 1069,
+     "fausses_alertes": 499,
+     "part_trouves": 0.72,
+     "part_trouves_95%": [
+      0.619,
+      0.861
+     ],
+     "part_bien_nommes": 0.63,
+     "fausses_alertes_mediane": 19.5,
+     "fausses_alertes_moyenne": 24.9,
+     "fausses_alertes_min_max": [
+      1,
+      57
+     ],
+     "part_surface_fausse": 0.0129,
+     "par_classe": {
+      "Traînée du racleur": {
+       "defauts": 90,
+       "trouves": 56,
+       "bien_nommes": 51
+      },
+      "Étalement incomplet": {
+       "defauts": 13,
+       "trouves": 9,
+       "bien_nommes": 8
+      },
+      "Pièce qui dépasse": {
+       "defauts": 127,
+       "trouves": 126,
+       "bien_nommes": 125
+      },
+      "Débris": {
+       "defauts": 167,
+       "trouves": 95,
+       "bien_nommes": 66
+      }
+     }
+    }
+   }
+  },
+  "U-Net": {
+   "defaut_ou_non": {
+    "precision": 0.686,
+    "rappel": 0.701,
+    "f1": 0.693,
+    "iou": 0.531
+   },
+   "f1_moyen_defauts": 0.447,
+   "f1_moyen_defauts_95%": [
+    0.316,
+    0.505
+   ],
+   "f1_moyen_par_tour": [
+    0.528,
+    0.451,
+    0.106,
+    0.474,
+    0.455
+   ],
+   "par_classe": {
+    "Poudre": {
+     "precision": 0.972,
+     "rappel": 0.959,
+     "f1": 0.966,
+     "iou": 0.933
+    },
+    "Pièce": {
+     "precision": 0.938,
+     "rappel": 0.958,
+     "f1": 0.948,
+     "iou": 0.9
+    },
+    "Traînée du racleur": {
+     "precision": 0.123,
+     "rappel": 0.058,
+     "f1": 0.079,
+     "iou": 0.041
+    },
+    "Étalement incomplet": {
+     "precision": 0.798,
+     "rappel": 0.783,
+     "f1": 0.79,
+     "iou": 0.653
+    },
+    "Pièce qui dépasse": {
+     "precision": 0.691,
+     "rappel": 0.657,
+     "f1": 0.674,
+     "iou": 0.508
+    },
+    "Débris": {
+     "precision": 0.193,
+     "rappel": 0.34,
+     "f1": 0.246,
+     "iou": 0.14
+    },
+    "Suie": {
+     "precision": 0.592,
+     "rappel": 0.692,
+     "f1": 0.638,
+     "iou": 0.468
+    }
+   },
+   "confusion": [
+    [
+     78122054,
+     516366,
+     92168,
+     669410,
+     274671,
+     211291,
+     1560640
+    ],
+    [
+     355637,
+     13365458,
+     56,
+     1446,
+     30030,
+     185361,
+     16315
+    ],
+    [
+     194669,
+     13014,
+     15221,
+     182,
+     241,
+     2663,
+     35972
+    ],
+    [
+     724903,
+     5668,
+     5901,
+     2914626,
+     17569,
+     15980,
+     35936
+    ],
+    [
+     31474,
+     316340,
+     13,
+     26573,
+     725802,
+     3970,
+     955
+    ],
+    [
+     84356,
+     32799,
+     7216,
+     3836,
+     1658,
+     167111,
+     194743
+    ],
+    [
+     864519,
+     4731,
+     2893,
+     38534,
+     72,
+     281038,
+     2676284
+    ]
+   ],
+   "par_surface_min": {
+    "50": {
+     "defauts": 736,
+     "trouves": 580,
+     "bien_nommes": 555,
+     "alertes": 1339,
+     "fausses_alertes": 499,
+     "part_trouves": 0.788,
+     "part_trouves_95%": [
+      0.715,
+      0.853
+     ],
+     "part_bien_nommes": 0.754,
+     "fausses_alertes_mediane": 23.0,
+     "fausses_alertes_moyenne": 24.9,
+     "fausses_alertes_min_max": [
+      0,
+      83
+     ],
+     "part_surface_fausse": 0.0138,
+     "par_classe": {
+      "Traînée du racleur": {
+       "defauts": 94,
+       "trouves": 13,
+       "bien_nommes": 12
+      },
+      "Étalement incomplet": {
+       "defauts": 13,
+       "trouves": 12,
+       "bien_nommes": 12
+      },
+      "Pièce qui dépasse": {
+       "defauts": 408,
+       "trouves": 396,
+       "bien_nommes": 384
+      },
+      "Débris": {
+       "defauts": 221,
+       "trouves": 159,
+       "bien_nommes": 147
+      }
+     }
+    },
+    "100": {
+     "defauts": 525,
+     "trouves": 383,
+     "bien_nommes": 365,
+     "alertes": 834,
+     "fausses_alertes": 251,
+     "part_trouves": 0.73,
+     "part_trouves_95%": [
+      0.631,
+      0.802
+     ],
+     "part_bien_nommes": 0.695,
+     "fausses_alertes_mediane": 11.0,
+     "fausses_alertes_moyenne": 12.6,
+     "fausses_alertes_min_max": [
+      0,
+      33
+     ],
+     "part_surface_fausse": 0.0138,
+     "par_classe": {
+      "Traînée du racleur": {
+       "defauts": 92,
+       "trouves": 13,
+       "bien_nommes": 12
+      },
+      "Étalement incomplet": {
+       "defauts": 13,
+       "trouves": 12,
+       "bien_nommes": 12
+      },
+      "Pièce qui dépasse": {
+       "defauts": 225,
+       "trouves": 221,
+       "bien_nommes": 216
+      },
+      "Débris": {
+       "defauts": 195,
+       "trouves": 137,
+       "bien_nommes": 125
+      }
+     }
+    },
+    "200": {
+     "defauts": 397,
+     "trouves": 265,
+     "bien_nommes": 248,
+     "alertes": 551,
+     "fausses_alertes": 165,
+     "part_trouves": 0.668,
+     "part_trouves_95%": [
+      0.549,
+      0.776
+     ],
+     "part_bien_nommes": 0.625,
+     "fausses_alertes_mediane": 7.0,
+     "fausses_alertes_moyenne": 8.2,
+     "fausses_alertes_min_max": [
+      0,
+      25
+     ],
+     "part_surface_fausse": 0.0138,
+     "par_classe": {
+      "Traînée du racleur": {
+       "defauts": 90,
+       "trouves": 12,
+       "bien_nommes": 11
+      },
+      "Étalement incomplet": {
+       "defauts": 13,
+       "trouves": 12,
+       "bien_nommes": 12
+      },
+      "Pièce qui dépasse": {
+       "defauts": 127,
+       "trouves": 125,
+       "bien_nommes": 121
+      },
+      "Débris": {
+       "defauts": 167,
+       "trouves": 116,
+       "bien_nommes": 104
+      }
+     }
+    }
+   }
+  }
+ },
+ "unet_contre_foret": {
+  "gain_f1_moyen": 0.186,
+  "gain_95%": [
+   -0.04,
+   0.281
+  ],
+  "part_des_tirages_en_faveur_du_unet": 0.9283,
+  "gain_sans_un_groupe": {
+   "4": 0.191,
+   "6": 0.209,
+   "7-8": 0.19,
+   "10-11": 0.194,
+   "12-13": 0.172,
+   "14": 0.182,
+   "15-16": 0.189,
+   "17": 0.2,
+   "18": 0.185,
+   "19": 0.165,
+   "20-21-22": 0.039,
+   "33": 0.22,
+   "161": 0.186,
+   "216": 0.184
+  },
+  "tirages_defavorables_avec_chaque_groupe": {
+   "4": 490,
+   "6": 617,
+   "7-8": 492,
+   "10-11": 475,
+   "12-13": 274,
+   "14": 482,
+   "15-16": 350,
+   "17": 669,
+   "18": 507,
+   "19": 300,
+   "20-21-22": 0,
+   "33": 651,
+   "161": 475,
+   "216": 502
+  }
+ },
+ "objectifs": {
+  "1. mieux que la forêt": false,
+  "2a. 70 % des défauts trouvés": true,
+  "2b. médiane de 5 fausses alertes au plus": false,
+  "2c. 1 % de surface signalée à tort au plus": false,
+  "3. 60 secondes par couche au plus, sur batterie": false
+ }
+}

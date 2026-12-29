@@ -96,19 +96,47 @@ def _part_par_defaut(defauts: Defauts, condition: np.ndarray) -> np.ndarray:
     return touches / np.maximum(defauts.surfaces, 1)
 
 
-def comparer(vrai: np.ndarray, predit: np.ndarray, surface_min: int = SURFACE_MIN_PX) -> Bilan:
-    """Compte les défauts trouvés et les fausses alertes d'une couche."""
+class Jugement(NamedTuple):
+    reels: Defauts
+    signales: Defauts
+    part_trouvee: np.ndarray  # pour chaque vrai défaut, part de ses pixels signalés
+    part_bien_nommee: np.ndarray  # idem, avec la bonne classe
+    part_juste: np.ndarray  # pour chaque alerte, part de ses pixels proches d'un vrai défaut
+    jugeables: np.ndarray  # fausse si l'alerte est surtout hors de la zone annotée
+    surface_fausse_alerte: float
+
+    @property
+    def trouves(self) -> np.ndarray:
+        return self.part_trouvee >= PART_TROUVEE_MIN
+
+    @property
+    def bien_nommes(self) -> np.ndarray:
+        return self.part_bien_nommee >= PART_TROUVEE_MIN
+
+    @property
+    def fausses(self) -> np.ndarray:
+        return (self.part_juste < PART_JUSTE_MIN) & self.jugeables
+
+
+def juger(vrai: np.ndarray, predit: np.ndarray, surface_min: int = SURFACE_MIN_PX) -> Jugement:
+    """Compare défaut par défaut et alerte par alerte."""
     annotes = vrai != NON_ANNOTE
     reels, signales = trouver_defauts(vrai, surface_min), trouver_defauts(predit, surface_min)
     vrai_defaut, predit_defaut = np.isin(vrai, DEFAUTS), np.isin(predit, DEFAUTS)
-
-    trouves = _part_par_defaut(reels, predit_defaut) >= PART_TROUVEE_MIN
-    bonne_classe = _part_par_defaut(reels, vrai == predit) >= PART_TROUVEE_MIN
-
-    # Une alerte placée surtout hors de la zone annotée ne peut être jugée : on l'ignore.
-    jugeables = _part_par_defaut(signales, annotes) >= 0.5
     proche = _agrandir(vrai_defaut, TOLERANCE_PX).astype(bool)
-    fausses = (_part_par_defaut(signales, proche) < PART_JUSTE_MIN) & jugeables
-    surface = (predit_defaut & annotes & ~proche).sum() / max(1, annotes.sum())
-    return Bilan(len(reels.classes), int(trouves.sum()), int(bonne_classe.sum()),
-                 int(jugeables.sum()), int(fausses.sum()), float(surface))
+    return Jugement(
+        reels, signales,
+        part_trouvee=_part_par_defaut(reels, predit_defaut),
+        part_bien_nommee=_part_par_defaut(reels, vrai == predit),
+        part_juste=_part_par_defaut(signales, proche),
+        # Une alerte placée surtout hors de la zone annotée ne peut être jugée : on l'ignore.
+        jugeables=_part_par_defaut(signales, annotes) >= 0.5,
+        surface_fausse_alerte=float((predit_defaut & annotes & ~proche).sum() / max(1, annotes.sum())),
+    )
+
+
+def comparer(vrai: np.ndarray, predit: np.ndarray, surface_min: int = SURFACE_MIN_PX) -> Bilan:
+    """Compte les défauts trouvés et les fausses alertes d'une couche."""
+    j = juger(vrai, predit, surface_min)
+    return Bilan(len(j.reels.classes), int(j.trouves.sum()), int(j.bien_nommes.sum()),
+                 int(j.jugeables.sum()), int(j.fausses.sum()), j.surface_fausse_alerte)
