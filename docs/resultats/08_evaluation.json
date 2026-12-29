@@ -681,6 +681,7 @@
   "2a. 70 % des défauts trouvés": true,
   "2b. médiane de 5 fausses alertes au plus": false,
   "2c. 1 % de surface signalée à tort au plus": false,
+  "3. 60 secondes par couche au plus, sur secteur": true,
   "3. 60 secondes par couche au plus, sur batterie": false
  }
 }

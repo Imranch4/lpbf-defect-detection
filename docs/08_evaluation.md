@@ -21,7 +21,7 @@ Code : `src/evaluer.py` et `src/analyser_erreurs.py`. Chiffres : [08_evaluation.
 | Au moins 70 % des défauts trouvés | 73,0 % (383 sur 525) | Oui, de peu |
 | Médiane de 5 fausses alertes par couche au plus | 11 | **Non** |
 | 1 % de la surface signalée à tort au plus | 1,38 % | **Non** |
-| 60 secondes par couche au plus, sur le PC | 77,8 s sur batterie | **Non** ; à mesurer aussi sur secteur |
+| 60 secondes par couche au plus, sur le PC | 49,3 s sur secteur, 77,8 s sur batterie | Oui, sur secteur seulement |
 
 L'intervalle qui contient 95 % des tirages va de 63,1 % à 80,2 % pour les défauts trouvés. L'objectif de 70 % n'est donc pas garanti sur d'autres couches.
 
@@ -129,11 +129,12 @@ Au prétraitement, l'éclairage n'avait volontairement pas été corrigé, de pe
 
 ## Temps de calcul
 
-| Temps par couche, sur batterie | Otsu | Random Forest | U-Net |
+| Temps médian par couche | Otsu | Random Forest | U-Net |
 |---|---:|---:|---:|
-| Médiane sur 3 couches (4, 12 et 216) | 0,9 s | 62,7 s | 77,8 s |
+| Sur secteur | 0,4 s | 36,5 s | 49,3 s |
+| Sur batterie | 0,9 s | 62,7 s | 77,8 s |
 
-Mesuré sur un PC portable sans carte graphique, de la lecture des photos au masque final. Le PC était sur batterie, et Windows ralentit alors le processeur. La mesure sur secteur reste à faire. Chiffres : [08_temps.json](resultats/08_temps.json).
+Mesuré sur les couches 4, 12 et 216, avec un PC portable sans carte graphique, de la lecture des photos au masque final. Sur batterie, Windows ralentit le processeur. Chiffres : [08_temps.json](resultats/08_temps.json).
 
 ## Ce qu'il faudrait essayer
 

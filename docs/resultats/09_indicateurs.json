@@ -1,0 +1,1178 @@
+{
+ "poids": {
+  "gravite": {
+   "Pièce qui dépasse": 3,
+   "Étalement incomplet": 2,
+   "Débris": 2,
+   "Traînée du racleur": 1
+  },
+  "tailles_mm2": [
+   10,
+   100
+  ],
+  "pres_d_une_piece": 2,
+  "points_pour_un_score_de_50": 100
+ },
+ "comparaison_a_l_annotation": {
+  "U-Net": {
+   "score_risque": {
+    "accord_des_rangs": 0.723,
+    "accord_95%": [
+     0.404,
+     0.906
+    ],
+    "ecart_moyen": 17.04,
+    "ecart_moyen_signe": 11.49,
+    "5_premieres_annotation": [
+     13,
+     20,
+     14,
+     21,
+     12
+    ],
+    "5_premieres_modele": [
+     13,
+     20,
+     21,
+     14,
+     33
+    ],
+    "en_commun": 4
+   },
+   "surface_anormale_%": {
+    "accord_des_rangs": 0.854,
+    "accord_95%": [
+     0.645,
+     0.98
+    ],
+    "ecart_moyen": 2.155,
+    "ecart_moyen_signe": 0.1,
+    "5_premieres_annotation": [
+     19,
+     15,
+     21,
+     161,
+     6
+    ],
+    "5_premieres_modele": [
+     19,
+     15,
+     21,
+     161,
+     33
+    ],
+    "en_commun": 4
+   },
+   "nombre_defauts": {
+    "accord_des_rangs": 0.79,
+    "accord_95%": [
+     0.575,
+     0.935
+    ],
+    "ecart_moyen": 18.6,
+    "ecart_moyen_signe": 15.2,
+    "5_premieres_annotation": [
+     13,
+     14,
+     20,
+     12,
+     33
+    ],
+    "5_premieres_modele": [
+     13,
+     12,
+     14,
+     21,
+     20
+    ],
+    "en_commun": 4
+   },
+   "plus_grand_mm2": {
+    "accord_des_rangs": 0.837,
+    "accord_95%": [
+     0.561,
+     0.968
+    ],
+    "ecart_moyen": 742.665,
+    "ecart_moyen_signe": -172.975,
+    "5_premieres_annotation": [
+     19,
+     21,
+     15,
+     161,
+     10
+    ],
+    "5_premieres_modele": [
+     19,
+     15,
+     21,
+     4,
+     161
+    ],
+    "en_commun": 4
+   }
+  },
+  "Random Forest": {
+   "score_risque": {
+    "accord_des_rangs": 0.784,
+    "accord_95%": [
+     0.467,
+     0.912
+    ],
+    "ecart_moyen": 25.44,
+    "ecart_moyen_signe": 24.78,
+    "5_premieres_annotation": [
+     13,
+     20,
+     14,
+     21,
+     12
+    ],
+    "5_premieres_modele": [
+     13,
+     20,
+     21,
+     33,
+     15
+    ],
+    "en_commun": 3
+   },
+   "surface_anormale_%": {
+    "accord_des_rangs": 0.662,
+    "accord_95%": [
+     0.316,
+     0.854
+    ],
+    "ecart_moyen": 2.865,
+    "ecart_moyen_signe": -1.486,
+    "5_premieres_annotation": [
+     19,
+     15,
+     21,
+     161,
+     6
+    ],
+    "5_premieres_modele": [
+     21,
+     6,
+     15,
+     13,
+     4
+    ],
+    "en_commun": 3
+   },
+   "nombre_defauts": {
+    "accord_des_rangs": 0.632,
+    "accord_95%": [
+     0.135,
+     0.845
+    ],
+    "ecart_moyen": 61.2,
+    "ecart_moyen_signe": 59.7,
+    "5_premieres_annotation": [
+     13,
+     14,
+     20,
+     12,
+     33
+    ],
+    "5_premieres_modele": [
+     13,
+     20,
+     21,
+     22,
+     16
+    ],
+    "en_commun": 2
+   },
+   "plus_grand_mm2": {
+    "accord_des_rangs": 0.56,
+    "accord_95%": [
+     0.148,
+     0.836
+    ],
+    "ecart_moyen": 1444.285,
+    "ecart_moyen_signe": -1266.235,
+    "5_premieres_annotation": [
+     19,
+     21,
+     15,
+     161,
+     10
+    ],
+    "5_premieres_modele": [
+     21,
+     6,
+     15,
+     4,
+     10
+    ],
+    "en_commun": 3
+   }
+  }
+ },
+ "effet_des_poids_sur_l_ordre_des_couches": {
+  "même gravité pour tous les défauts": {
+   "accord_des_rangs": 0.977,
+   "5_premieres_en_commun": 4
+  },
+  "traînée plus grave (2)": {
+   "accord_des_rangs": 0.991,
+   "5_premieres_en_commun": 4
+  },
+  "étalement incomplet plus grave (3)": {
+   "accord_des_rangs": 0.998,
+   "5_premieres_en_commun": 5
+  },
+  "sans tenir compte de la taille": {
+   "accord_des_rangs": 0.961,
+   "5_premieres_en_commun": 4
+  },
+  "sans tenir compte de la position": {
+   "accord_des_rangs": 0.986,
+   "5_premieres_en_commun": 5
+  }
+ },
+ "par_couche": {
+  "4": {
+   "Annotation": {
+    "score_risque": 44.4,
+    "surface_anormale_%": 7.859,
+    "nombre_defauts": 13,
+    "defauts_par_classe": {
+     "Traînée du racleur": 5,
+     "Étalement incomplet": 1,
+     "Pièce qui dépasse": 7,
+     "Débris": 0
+    },
+    "defauts_pres_d_une_piece": 13,
+    "taille_mediane_mm2": 4.3,
+    "plus_grand_mm2": 3908.1,
+    "suie_%": 0.545
+   },
+   "U-Net": {
+    "score_risque": 48.5,
+    "surface_anormale_%": 7.451,
+    "nombre_defauts": 21,
+    "defauts_par_classe": {
+     "Traînée du racleur": 10,
+     "Étalement incomplet": 4,
+     "Pièce qui dépasse": 4,
+     "Débris": 3
+    },
+    "defauts_pres_d_une_piece": 10,
+    "taille_mediane_mm2": 4.9,
+    "plus_grand_mm2": 3361.8,
+    "suie_%": 1.119
+   },
+   "Random Forest": {
+    "score_risque": 68.6,
+    "surface_anormale_%": 4.47,
+    "nombre_defauts": 63,
+    "defauts_par_classe": {
+     "Traînée du racleur": 36,
+     "Étalement incomplet": 10,
+     "Pièce qui dépasse": 7,
+     "Débris": 10
+    },
+    "defauts_pres_d_une_piece": 42,
+    "taille_mediane_mm2": 3.2,
+    "plus_grand_mm2": 1450.0,
+    "suie_%": 1.308
+   }
+  },
+  "6": {
+   "Annotation": {
+    "score_risque": 50.2,
+    "surface_anormale_%": 8.898,
+    "nombre_defauts": 17,
+    "defauts_par_classe": {
+     "Traînée du racleur": 5,
+     "Étalement incomplet": 1,
+     "Pièce qui dépasse": 3,
+     "Débris": 8
+    },
+    "defauts_pres_d_une_piece": 11,
+    "taille_mediane_mm2": 23.9,
+    "plus_grand_mm2": 3908.1,
+    "suie_%": 9.711
+   },
+   "U-Net": {
+    "score_risque": 60.6,
+    "surface_anormale_%": 6.529,
+    "nombre_defauts": 25,
+    "defauts_par_classe": {
+     "Traînée du racleur": 0,
+     "Étalement incomplet": 5,
+     "Pièce qui dépasse": 5,
+     "Débris": 15
+    },
+    "defauts_pres_d_une_piece": 19,
+    "taille_mediane_mm2": 11.9,
+    "plus_grand_mm2": 2471.9,
+    "suie_%": 8.975
+   },
+   "Random Forest": {
+    "score_risque": 75.7,
+    "surface_anormale_%": 9.206,
+    "nombre_defauts": 101,
+    "defauts_par_classe": {
+     "Traînée du racleur": 64,
+     "Étalement incomplet": 17,
+     "Pièce qui dépasse": 6,
+     "Débris": 14
+    },
+    "defauts_pres_d_une_piece": 41,
+    "taille_mediane_mm2": 2.8,
+    "plus_grand_mm2": 1829.5,
+    "suie_%": 12.269
+   }
+  },
+  "7": {
+   "Annotation": {
+    "score_risque": 15.3,
+    "surface_anormale_%": 0.77,
+    "nombre_defauts": 4,
+    "defauts_par_classe": {
+     "Traînée du racleur": 2,
+     "Étalement incomplet": 1,
+     "Pièce qui dépasse": 1,
+     "Débris": 0
+    },
+    "defauts_pres_d_une_piece": 3,
+    "taille_mediane_mm2": 11.8,
+    "plus_grand_mm2": 350.1,
+    "suie_%": 2.809
+   },
+   "U-Net": {
+    "score_risque": 51.0,
+    "surface_anormale_%": 1.373,
+    "nombre_defauts": 21,
+    "defauts_par_classe": {
+     "Traînée du racleur": 0,
+     "Étalement incomplet": 1,
+     "Pièce qui dépasse": 3,
+     "Débris": 17
+    },
+    "defauts_pres_d_une_piece": 21,
+    "taille_mediane_mm2": 1.9,
+    "plus_grand_mm2": 630.0,
+    "suie_%": 7.533
+   },
+   "Random Forest": {
+    "score_risque": 53.1,
+    "surface_anormale_%": 0.812,
+    "nombre_defauts": 25,
+    "defauts_par_classe": {
+     "Traînée du racleur": 5,
+     "Étalement incomplet": 10,
+     "Pièce qui dépasse": 10,
+     "Débris": 0
+    },
+    "defauts_pres_d_une_piece": 12,
+    "taille_mediane_mm2": 4.1,
+    "plus_grand_mm2": 173.9,
+    "suie_%": 6.803
+   }
+  },
+  "8": {
+   "Annotation": {
+    "score_risque": 20.6,
+    "surface_anormale_%": 0.134,
+    "nombre_defauts": 4,
+    "defauts_par_classe": {
+     "Traînée du racleur": 0,
+     "Étalement incomplet": 0,
+     "Pièce qui dépasse": 1,
+     "Débris": 3
+    },
+    "defauts_pres_d_une_piece": 4,
+    "taille_mediane_mm2": 10.9,
+    "plus_grand_mm2": 18.1,
+    "suie_%": 2.319
+   },
+   "U-Net": {
+    "score_risque": 68.2,
+    "surface_anormale_%": 1.165,
+    "nombre_defauts": 37,
+    "defauts_par_classe": {
+     "Traînée du racleur": 0,
+     "Étalement incomplet": 0,
+     "Pièce qui dépasse": 1,
+     "Débris": 36
+    },
+    "defauts_pres_d_une_piece": 37,
+    "taille_mediane_mm2": 5.2,
+    "plus_grand_mm2": 124.9,
+    "suie_%": 10.294
+   },
+   "Random Forest": {
+    "score_risque": 49.2,
+    "surface_anormale_%": 0.519,
+    "nombre_defauts": 31,
+    "defauts_par_classe": {
+     "Traînée du racleur": 4,
+     "Étalement incomplet": 22,
+     "Pièce qui dépasse": 5,
+     "Débris": 0
+    },
+    "defauts_pres_d_une_piece": 8,
+    "taille_mediane_mm2": 2.4,
+    "plus_grand_mm2": 56.1,
+    "suie_%": 9.846
+   }
+  },
+  "10": {
+   "Annotation": {
+    "score_risque": 5.7,
+    "surface_anormale_%": 7.885,
+    "nombre_defauts": 1,
+    "defauts_par_classe": {
+     "Traînée du racleur": 0,
+     "Étalement incomplet": 1,
+     "Pièce qui dépasse": 0,
+     "Débris": 0
+    },
+    "defauts_pres_d_une_piece": 0,
+    "taille_mediane_mm2": 4253.4,
+    "plus_grand_mm2": 4253.4,
+    "suie_%": 0.807
+   },
+   "U-Net": {
+    "score_risque": 33.3,
+    "surface_anormale_%": 5.712,
+    "nombre_defauts": 13,
+    "defauts_par_classe": {
+     "Traînée du racleur": 8,
+     "Étalement incomplet": 4,
+     "Pièce qui dépasse": 1,
+     "Débris": 0
+    },
+    "defauts_pres_d_une_piece": 4,
+    "taille_mediane_mm2": 3.9,
+    "plus_grand_mm2": 2801.7,
+    "suie_%": 0.731
+   },
+   "Random Forest": {
+    "score_risque": 51.5,
+    "surface_anormale_%": 4.332,
+    "nombre_defauts": 45,
+    "defauts_par_classe": {
+     "Traînée du racleur": 38,
+     "Étalement incomplet": 6,
+     "Pièce qui dépasse": 1,
+     "Débris": 0
+    },
+    "defauts_pres_d_une_piece": 13,
+    "taille_mediane_mm2": 2.1,
+    "plus_grand_mm2": 1125.1,
+    "suie_%": 1.13
+   }
+  },
+  "11": {
+   "Annotation": {
+    "score_risque": 12.3,
+    "surface_anormale_%": 0.144,
+    "nombre_defauts": 3,
+    "defauts_par_classe": {
+     "Traînée du racleur": 2,
+     "Étalement incomplet": 0,
+     "Pièce qui dépasse": 1,
+     "Débris": 0
+    },
+    "defauts_pres_d_une_piece": 3,
+    "taille_mediane_mm2": 19.9,
+    "plus_grand_mm2": 23.0,
+    "suie_%": 0.97
+   },
+   "U-Net": {
+    "score_risque": 29.6,
+    "surface_anormale_%": 0.792,
+    "nombre_defauts": 17,
+    "defauts_par_classe": {
+     "Traînée du racleur": 13,
+     "Étalement incomplet": 3,
+     "Pièce qui dépasse": 1,
+     "Débris": 0
+    },
+    "defauts_pres_d_une_piece": 3,
+    "taille_mediane_mm2": 2.5,
+    "plus_grand_mm2": 112.8,
+    "suie_%": 1.794
+   },
+   "Random Forest": {
+    "score_risque": 61.2,
+    "surface_anormale_%": 0.774,
+    "nombre_defauts": 59,
+    "defauts_par_classe": {
+     "Traînée du racleur": 31,
+     "Étalement incomplet": 15,
+     "Pièce qui dépasse": 13,
+     "Débris": 0
+    },
+    "defauts_pres_d_une_piece": 21,
+    "taille_mediane_mm2": 1.5,
+    "plus_grand_mm2": 79.4,
+    "suie_%": 1.918
+   }
+  },
+  "12": {
+   "Annotation": {
+    "score_risque": 69.7,
+    "surface_anormale_%": 2.256,
+    "nombre_defauts": 47,
+    "defauts_par_classe": {
+     "Traînée du racleur": 2,
+     "Étalement incomplet": 0,
+     "Pièce qui dépasse": 4,
+     "Débris": 41
+    },
+    "defauts_pres_d_une_piece": 13,
+    "taille_mediane_mm2": 26.9,
+    "plus_grand_mm2": 48.3,
+    "suie_%": 3.832
+   },
+   "U-Net": {
+    "score_risque": 71.3,
+    "surface_anormale_%": 1.925,
+    "nombre_defauts": 80,
+    "defauts_par_classe": {
+     "Traînée du racleur": 19,
+     "Étalement incomplet": 8,
+     "Pièce qui dépasse": 4,
+     "Débris": 49
+    },
+    "defauts_pres_d_une_piece": 21,
+    "taille_mediane_mm2": 3.5,
+    "plus_grand_mm2": 176.8,
+    "suie_%": 5.364
+   },
+   "Random Forest": {
+    "score_risque": 74.2,
+    "surface_anormale_%": 1.757,
+    "nombre_defauts": 93,
+    "defauts_par_classe": {
+     "Traînée du racleur": 39,
+     "Étalement incomplet": 9,
+     "Pièce qui dépasse": 13,
+     "Débris": 32
+    },
+    "defauts_pres_d_une_piece": 46,
+    "taille_mediane_mm2": 3.7,
+    "plus_grand_mm2": 206.3,
+    "suie_%": 6.817
+   }
+  },
+  "13": {
+   "Annotation": {
+    "score_risque": 90.2,
+    "surface_anormale_%": 5.9,
+    "nombre_defauts": 156,
+    "defauts_par_classe": {
+     "Traînée du racleur": 9,
+     "Étalement incomplet": 2,
+     "Pièce qui dépasse": 81,
+     "Débris": 64
+    },
+    "defauts_pres_d_une_piece": 137,
+    "taille_mediane_mm2": 5.0,
+    "plus_grand_mm2": 415.7,
+    "suie_%": 6.657
+   },
+   "U-Net": {
+    "score_risque": 91.6,
+    "surface_anormale_%": 3.294,
+    "nombre_defauts": 247,
+    "defauts_par_classe": {
+     "Traînée du racleur": 68,
+     "Étalement incomplet": 12,
+     "Pièce qui dépasse": 92,
+     "Débris": 75
+    },
+    "defauts_pres_d_une_piece": 189,
+    "taille_mediane_mm2": 2.7,
+    "plus_grand_mm2": 94.1,
+    "suie_%": 8.735
+   },
+   "Random Forest": {
+    "score_risque": 94.4,
+    "surface_anormale_%": 4.946,
+    "nombre_defauts": 370,
+    "defauts_par_classe": {
+     "Traînée du racleur": 124,
+     "Étalement incomplet": 61,
+     "Pièce qui dépasse": 126,
+     "Débris": 59
+    },
+    "defauts_pres_d_une_piece": 312,
+    "taille_mediane_mm2": 3.1,
+    "plus_grand_mm2": 81.0,
+    "suie_%": 10.284
+   }
+  },
+  "14": {
+   "Annotation": {
+    "score_risque": 72.2,
+    "surface_anormale_%": 1.04,
+    "nombre_defauts": 61,
+    "defauts_par_classe": {
+     "Traînée du racleur": 3,
+     "Étalement incomplet": 0,
+     "Pièce qui dépasse": 1,
+     "Débris": 57
+    },
+    "defauts_pres_d_une_piece": 53,
+    "taille_mediane_mm2": 2.9,
+    "plus_grand_mm2": 77.6,
+    "suie_%": 3.597
+   },
+   "U-Net": {
+    "score_risque": 74.2,
+    "surface_anormale_%": 3.27,
+    "nombre_defauts": 63,
+    "defauts_par_classe": {
+     "Traînée du racleur": 15,
+     "Étalement incomplet": 4,
+     "Pièce qui dépasse": 0,
+     "Débris": 44
+    },
+    "defauts_pres_d_une_piece": 46,
+    "taille_mediane_mm2": 3.9,
+    "plus_grand_mm2": 316.2,
+    "suie_%": 1.126
+   },
+   "Random Forest": {
+    "score_risque": 65.6,
+    "surface_anormale_%": 1.858,
+    "nombre_defauts": 46,
+    "defauts_par_classe": {
+     "Traînée du racleur": 10,
+     "Étalement incomplet": 5,
+     "Pièce qui dépasse": 2,
+     "Débris": 29
+    },
+    "defauts_pres_d_une_piece": 28,
+    "taille_mediane_mm2": 5.3,
+    "plus_grand_mm2": 206.1,
+    "suie_%": 2.72
+   }
+  },
+  "15": {
+   "Annotation": {
+    "score_risque": 47.4,
+    "surface_anormale_%": 17.465,
+    "nombre_defauts": 7,
+    "defauts_par_classe": {
+     "Traînée du racleur": 0,
+     "Étalement incomplet": 2,
+     "Pièce qui dépasse": 5,
+     "Débris": 0
+    },
+    "defauts_pres_d_une_piece": 7,
+    "taille_mediane_mm2": 109.5,
+    "plus_grand_mm2": 8276.9,
+    "suie_%": 3.19
+   },
+   "U-Net": {
+    "score_risque": 63.0,
+    "surface_anormale_%": 14.783,
+    "nombre_defauts": 36,
+    "defauts_par_classe": {
+     "Traînée du racleur": 11,
+     "Étalement incomplet": 5,
+     "Pièce qui dépasse": 5,
+     "Débris": 15
+    },
+    "defauts_pres_d_une_piece": 22,
+    "taille_mediane_mm2": 2.9,
+    "plus_grand_mm2": 7089.9,
+    "suie_%": 6.61
+   },
+   "Random Forest": {
+    "score_risque": 79.5,
+    "surface_anormale_%": 8.432,
+    "nombre_defauts": 96,
+    "defauts_par_classe": {
+     "Traînée du racleur": 53,
+     "Étalement incomplet": 7,
+     "Pièce qui dépasse": 6,
+     "Débris": 30
+    },
+    "defauts_pres_d_une_piece": 61,
+    "taille_mediane_mm2": 3.4,
+    "plus_grand_mm2": 1813.7,
+    "suie_%": 8.604
+   }
+  },
+  "16": {
+   "Annotation": {
+    "score_risque": 39.0,
+    "surface_anormale_%": 0.117,
+    "nombre_defauts": 16,
+    "defauts_par_classe": {
+     "Traînée du racleur": 0,
+     "Étalement incomplet": 0,
+     "Pièce qui dépasse": 0,
+     "Débris": 16
+    },
+    "defauts_pres_d_une_piece": 16,
+    "taille_mediane_mm2": 3.6,
+    "plus_grand_mm2": 5.5,
+    "suie_%": 2.564
+   },
+   "U-Net": {
+    "score_risque": 66.8,
+    "surface_anormale_%": 0.973,
+    "nombre_defauts": 42,
+    "defauts_par_classe": {
+     "Traînée du racleur": 7,
+     "Étalement incomplet": 4,
+     "Pièce qui dépasse": 0,
+     "Débris": 31
+    },
+    "defauts_pres_d_une_piece": 32,
+    "taille_mediane_mm2": 6.6,
+    "plus_grand_mm2": 70.5,
+    "suie_%": 3.77
+   },
+   "Random Forest": {
+    "score_risque": 77.0,
+    "surface_anormale_%": 2.141,
+    "nombre_defauts": 108,
+    "defauts_par_classe": {
+     "Traînée du racleur": 66,
+     "Étalement incomplet": 13,
+     "Pièce qui dépasse": 1,
+     "Débris": 28
+    },
+    "defauts_pres_d_une_piece": 59,
+    "taille_mediane_mm2": 2.6,
+    "plus_grand_mm2": 218.0,
+    "suie_%": 4.037
+   }
+  },
+  "17": {
+   "Annotation": {
+    "score_risque": 23.1,
+    "surface_anormale_%": 0.832,
+    "nombre_defauts": 5,
+    "defauts_par_classe": {
+     "Traînée du racleur": 0,
+     "Étalement incomplet": 0,
+     "Pièce qui dépasse": 0,
+     "Débris": 5
+    },
+    "defauts_pres_d_une_piece": 2,
+    "taille_mediane_mm2": 85.9,
+    "plus_grand_mm2": 107.5,
+    "suie_%": 2.571
+   },
+   "U-Net": {
+    "score_risque": 61.5,
+    "surface_anormale_%": 8.445,
+    "nombre_defauts": 22,
+    "defauts_par_classe": {
+     "Traînée du racleur": 0,
+     "Étalement incomplet": 10,
+     "Pièce qui dépasse": 4,
+     "Débris": 8
+    },
+    "defauts_pres_d_une_piece": 15,
+    "taille_mediane_mm2": 27.0,
+    "plus_grand_mm2": 1717.5,
+    "suie_%": 2.52
+   },
+   "Random Forest": {
+    "score_risque": 45.7,
+    "surface_anormale_%": 0.501,
+    "nombre_defauts": 28,
+    "defauts_par_classe": {
+     "Traînée du racleur": 12,
+     "Étalement incomplet": 7,
+     "Pièce qui dépasse": 2,
+     "Débris": 7
+    },
+    "defauts_pres_d_une_piece": 13,
+    "taille_mediane_mm2": 2.6,
+    "plus_grand_mm2": 93.2,
+    "suie_%": 5.194
+   }
+  },
+  "18": {
+   "Annotation": {
+    "score_risque": 2.0,
+    "surface_anormale_%": 0.118,
+    "nombre_defauts": 1,
+    "defauts_par_classe": {
+     "Traînée du racleur": 1,
+     "Étalement incomplet": 0,
+     "Pièce qui dépasse": 0,
+     "Débris": 0
+    },
+    "defauts_pres_d_une_piece": 0,
+    "taille_mediane_mm2": 61.1,
+    "plus_grand_mm2": 61.1,
+    "suie_%": 0.177
+   },
+   "U-Net": {
+    "score_risque": 29.1,
+    "surface_anormale_%": 1.011,
+    "nombre_defauts": 17,
+    "defauts_par_classe": {
+     "Traînée du racleur": 12,
+     "Étalement incomplet": 3,
+     "Pièce qui dépasse": 0,
+     "Débris": 2
+    },
+    "defauts_pres_d_une_piece": 4,
+    "taille_mediane_mm2": 2.9,
+    "plus_grand_mm2": 388.2,
+    "suie_%": 0.093
+   },
+   "Random Forest": {
+    "score_risque": 50.0,
+    "surface_anormale_%": 0.824,
+    "nombre_defauts": 59,
+    "defauts_par_classe": {
+     "Traînée du racleur": 46,
+     "Étalement incomplet": 7,
+     "Pièce qui dépasse": 1,
+     "Débris": 5
+    },
+    "defauts_pres_d_une_piece": 10,
+    "taille_mediane_mm2": 2.0,
+    "plus_grand_mm2": 88.3,
+    "suie_%": 0.076
+   }
+  },
+  "19": {
+   "Annotation": {
+    "score_risque": 29.6,
+    "surface_anormale_%": 17.849,
+    "nombre_defauts": 4,
+    "defauts_par_classe": {
+     "Traînée du racleur": 0,
+     "Étalement incomplet": 2,
+     "Pièce qui dépasse": 2,
+     "Débris": 0
+    },
+    "defauts_pres_d_une_piece": 3,
+    "taille_mediane_mm2": 278.2,
+    "plus_grand_mm2": 9024.2,
+    "suie_%": 0.09
+   },
+   "U-Net": {
+    "score_risque": 16.7,
+    "surface_anormale_%": 19.819,
+    "nombre_defauts": 3,
+    "defauts_par_classe": {
+     "Traînée du racleur": 1,
+     "Étalement incomplet": 1,
+     "Pièce qui dépasse": 1,
+     "Débris": 0
+    },
+    "defauts_pres_d_une_piece": 2,
+    "taille_mediane_mm2": 16.5,
+    "plus_grand_mm2": 10683.9,
+    "suie_%": 0.014
+   },
+   "Random Forest": {
+    "score_risque": 60.0,
+    "surface_anormale_%": 1.216,
+    "nombre_defauts": 24,
+    "defauts_par_classe": {
+     "Traînée du racleur": 4,
+     "Étalement incomplet": 8,
+     "Pièce qui dépasse": 7,
+     "Débris": 5
+    },
+    "defauts_pres_d_une_piece": 19,
+    "taille_mediane_mm2": 10.2,
+    "plus_grand_mm2": 169.4,
+    "suie_%": 0.116
+   }
+  },
+  "20": {
+   "Annotation": {
+    "score_risque": 75.6,
+    "surface_anormale_%": 0.531,
+    "nombre_defauts": 50,
+    "defauts_par_classe": {
+     "Traînée du racleur": 5,
+     "Étalement incomplet": 0,
+     "Pièce qui dépasse": 45,
+     "Débris": 0
+    },
+    "defauts_pres_d_une_piece": 49,
+    "taille_mediane_mm2": 1.7,
+    "plus_grand_mm2": 30.0,
+    "suie_%": 7.591
+   },
+   "U-Net": {
+    "score_risque": 77.0,
+    "surface_anormale_%": 0.418,
+    "nombre_defauts": 52,
+    "defauts_par_classe": {
+     "Traînée du racleur": 0,
+     "Étalement incomplet": 0,
+     "Pièce qui dépasse": 51,
+     "Débris": 1
+    },
+    "defauts_pres_d_une_piece": 52,
+    "taille_mediane_mm2": 1.6,
+    "plus_grand_mm2": 18.2,
+    "suie_%": 2.288
+   },
+   "Random Forest": {
+    "score_risque": 87.8,
+    "surface_anormale_%": 3.409,
+    "nombre_defauts": 161,
+    "defauts_par_classe": {
+     "Traînée du racleur": 62,
+     "Étalement incomplet": 18,
+     "Pièce qui dépasse": 81,
+     "Débris": 0
+    },
+    "defauts_pres_d_une_piece": 136,
+    "taille_mediane_mm2": 2.0,
+    "plus_grand_mm2": 602.2,
+    "suie_%": 5.002
+   }
+  },
+  "21": {
+   "Annotation": {
+    "score_risque": 71.4,
+    "surface_anormale_%": 16.478,
+    "nombre_defauts": 39,
+    "defauts_par_classe": {
+     "Traînée du racleur": 3,
+     "Étalement incomplet": 0,
+     "Pièce qui dépasse": 36,
+     "Débris": 0
+    },
+    "defauts_pres_d_une_piece": 39,
+    "taille_mediane_mm2": 5.2,
+    "plus_grand_mm2": 8563.8,
+    "suie_%": 3.719
+   },
+   "U-Net": {
+    "score_risque": 76.5,
+    "surface_anormale_%": 10.893,
+    "nombre_defauts": 54,
+    "defauts_par_classe": {
+     "Traînée du racleur": 0,
+     "Étalement incomplet": 15,
+     "Pièce qui dépasse": 39,
+     "Débris": 0
+    },
+    "defauts_pres_d_une_piece": 52,
+    "taille_mediane_mm2": 3.0,
+    "plus_grand_mm2": 5445.0,
+    "suie_%": 1.347
+   },
+   "Random Forest": {
+    "score_risque": 86.8,
+    "surface_anormale_%": 18.978,
+    "nombre_defauts": 142,
+    "defauts_par_classe": {
+     "Traînée du racleur": 69,
+     "Étalement incomplet": 23,
+     "Pièce qui dépasse": 50,
+     "Débris": 0
+    },
+    "defauts_pres_d_une_piece": 116,
+    "taille_mediane_mm2": 3.7,
+    "plus_grand_mm2": 8254.6,
+    "suie_%": 3.579
+   }
+  },
+  "22": {
+   "Annotation": {
+    "score_risque": 62.0,
+    "surface_anormale_%": 1.039,
+    "nombre_defauts": 37,
+    "defauts_par_classe": {
+     "Traînée du racleur": 22,
+     "Étalement incomplet": 0,
+     "Pièce qui dépasse": 15,
+     "Débris": 0
+    },
+    "defauts_pres_d_une_piece": 36,
+    "taille_mediane_mm2": 5.7,
+    "plus_grand_mm2": 87.1,
+    "suie_%": 4.797
+   },
+   "U-Net": {
+    "score_risque": 19.4,
+    "surface_anormale_%": 0.069,
+    "nombre_defauts": 4,
+    "defauts_par_classe": {
+     "Traînée du racleur": 0,
+     "Étalement incomplet": 0,
+     "Pièce qui dépasse": 4,
+     "Débris": 0
+    },
+    "defauts_pres_d_une_piece": 4,
+    "taille_mediane_mm2": 1.6,
+    "plus_grand_mm2": 6.8,
+    "suie_%": 2.562
+   },
+   "Random Forest": {
+    "score_risque": 76.2,
+    "surface_anormale_%": 2.943,
+    "nombre_defauts": 118,
+    "defauts_par_classe": {
+     "Traînée du racleur": 90,
+     "Étalement incomplet": 12,
+     "Pièce qui dépasse": 11,
+     "Débris": 5
+    },
+    "defauts_pres_d_une_piece": 90,
+    "taille_mediane_mm2": 2.3,
+    "plus_grand_mm2": 531.0,
+    "suie_%": 5.025
+   }
+  },
+  "33": {
+   "Annotation": {
+    "score_risque": 64.3,
+    "surface_anormale_%": 2.516,
+    "nombre_defauts": 43,
+    "defauts_par_classe": {
+     "Traînée du racleur": 27,
+     "Étalement incomplet": 1,
+     "Pièce qui dépasse": 14,
+     "Débris": 1
+    },
+    "defauts_pres_d_une_piece": 27,
+    "taille_mediane_mm2": 21.4,
+    "plus_grand_mm2": 189.5,
+    "suie_%": 12.242
+   },
+   "U-Net": {
+    "score_risque": 74.0,
+    "surface_anormale_%": 8.664,
+    "nombre_defauts": 45,
+    "defauts_par_classe": {
+     "Traînée du racleur": 0,
+     "Étalement incomplet": 18,
+     "Pièce qui dépasse": 11,
+     "Débris": 16
+    },
+    "defauts_pres_d_une_piece": 28,
+    "taille_mediane_mm2": 5.8,
+    "plus_grand_mm2": 1264.7,
+    "suie_%": 15.69
+   },
+   "Random Forest": {
+    "score_risque": 79.9,
+    "surface_anormale_%": 4.11,
+    "nombre_defauts": 96,
+    "defauts_par_classe": {
+     "Traînée du racleur": 39,
+     "Étalement incomplet": 29,
+     "Pièce qui dépasse": 18,
+     "Débris": 10
+    },
+    "defauts_pres_d_une_piece": 54,
+    "taille_mediane_mm2": 5.4,
+    "plus_grand_mm2": 309.4,
+    "suie_%": 21.478
+   }
+  },
+  "161": {
+   "Annotation": {
+    "score_risque": 13.8,
+    "surface_anormale_%": 12.531,
+    "nombre_defauts": 3,
+    "defauts_par_classe": {
+     "Traînée du racleur": 1,
+     "Étalement incomplet": 2,
+     "Pièce qui dépasse": 0,
+     "Débris": 0
+    },
+    "defauts_pres_d_une_piece": 1,
+    "taille_mediane_mm2": 1549.4,
+    "plus_grand_mm2": 4321.0,
+    "suie_%": 0.937
+   },
+   "U-Net": {
+    "score_risque": 20.0,
+    "surface_anormale_%": 9.215,
+    "nombre_defauts": 4,
+    "defauts_par_classe": {
+     "Traînée du racleur": 1,
+     "Étalement incomplet": 2,
+     "Pièce qui dépasse": 1,
+     "Débris": 0
+    },
+    "defauts_pres_d_une_piece": 2,
+    "taille_mediane_mm2": 503.7,
+    "plus_grand_mm2": 3318.3,
+    "suie_%": 0.671
+   },
+   "Random Forest": {
+    "score_risque": 60.0,
+    "surface_anormale_%": 3.463,
+    "nombre_defauts": 31,
+    "defauts_par_classe": {
+     "Traînée du racleur": 5,
+     "Étalement incomplet": 10,
+     "Pièce qui dépasse": 9,
+     "Débris": 7
+    },
+    "defauts_pres_d_une_piece": 20,
+    "taille_mediane_mm2": 2.6,
+    "plus_grand_mm2": 1033.2,
+    "suie_%": 2.133
+   }
+  },
+  "216": {
+   "Annotation": {
+    "score_risque": 43.2,
+    "surface_anormale_%": 0.824,
+    "nombre_defauts": 14,
+    "defauts_par_classe": {
+     "Traînée du racleur": 5,
+     "Étalement incomplet": 0,
+     "Pièce qui dépasse": 9,
+     "Débris": 0
+    },
+    "defauts_pres_d_une_piece": 13,
+    "taille_mediane_mm2": 4.8,
+    "plus_grand_mm2": 64.6,
+    "suie_%": 4.883
+   },
+   "U-Net": {
+    "score_risque": 49.5,
+    "surface_anormale_%": 1.381,
+    "nombre_defauts": 26,
+    "defauts_par_classe": {
+     "Traînée du racleur": 12,
+     "Étalement incomplet": 4,
+     "Pièce qui dépasse": 8,
+     "Débris": 2
+    },
+    "defauts_pres_d_une_piece": 12,
+    "taille_mediane_mm2": 2.6,
+    "plus_grand_mm2": 180.9,
+    "suie_%": 4.754
+   },
+   "Random Forest": {
+    "score_risque": 51.2,
+    "surface_anormale_%": 0.773,
+    "nombre_defauts": 23,
+    "defauts_par_classe": {
+     "Traînée du racleur": 3,
+     "Étalement incomplet": 6,
+     "Pièce qui dépasse": 11,
+     "Débris": 3
+    },
+    "defauts_pres_d_une_piece": 16,
+    "taille_mediane_mm2": 3.0,
+    "plus_grand_mm2": 88.5,
+    "suie_%": 7.114
+   }
+  }
+ }
+}
