@@ -1,0 +1,187 @@
+{
+ "tours": [
+  {
+   "tour": 1,
+   "otsu": {
+    "photo": 0,
+    "cote": "sombre",
+    "flou": 4
+   },
+   "otsu_defaut_ou_non": {
+    "precision": 0.046,
+    "rappel": 0.115,
+    "f1": 0.065,
+    "iou": 0.034
+   },
+   "foret_prudence": 0.25,
+   "foret_f1_moyen_par_prudence": {
+    "0.0": 0.16,
+    "0.25": 0.178,
+    "0.5": 0.113,
+    "0.75": 0.07,
+    "1.0": 0.062
+   }
+  },
+  {
+   "tour": 2,
+   "otsu": {
+    "photo": 0,
+    "cote": "sombre",
+    "flou": 4
+   },
+   "otsu_defaut_ou_non": {
+    "precision": 0.02,
+    "rappel": 0.58,
+    "f1": 0.039,
+    "iou": 0.02
+   },
+   "foret_prudence": 0.25,
+   "foret_f1_moyen_par_prudence": {
+    "0.0": 0.207,
+    "0.25": 0.278,
+    "0.5": 0.267,
+    "0.75": 0.239,
+    "1.0": 0.228
+   }
+  },
+  {
+   "tour": 3,
+   "otsu": {
+    "photo": 0,
+    "cote": "sombre",
+    "flou": 4
+   },
+   "otsu_defaut_ou_non": {
+    "precision": 0.113,
+    "rappel": 0.567,
+    "f1": 0.189,
+    "iou": 0.104
+   },
+   "foret_prudence": 0.5,
+   "foret_f1_moyen_par_prudence": {
+    "0.0": 0.306,
+    "0.25": 0.31,
+    "0.5": 0.334,
+    "0.75": 0.32,
+    "1.0": 0.31
+   }
+  },
+  {
+   "tour": 4,
+   "otsu": {
+    "photo": 1,
+    "cote": "les deux",
+    "flou": 4
+   },
+   "otsu_defaut_ou_non": {
+    "precision": 0.085,
+    "rappel": 0.184,
+    "f1": 0.117,
+    "iou": 0.062
+   },
+   "foret_prudence": 0.25,
+   "foret_f1_moyen_par_prudence": {
+    "0.0": 0.285,
+    "0.25": 0.318,
+    "0.5": 0.266,
+    "0.75": 0.211,
+    "1.0": 0.216
+   }
+  },
+  {
+   "tour": 5,
+   "otsu": {
+    "photo": 0,
+    "cote": "les deux",
+    "flou": 0
+   },
+   "otsu_defaut_ou_non": {
+    "precision": 0.047,
+    "rappel": 0.138,
+    "f1": 0.07,
+    "iou": 0.036
+   },
+   "foret_prudence": 0.5,
+   "foret_f1_moyen_par_prudence": {
+    "0.0": 0.315,
+    "0.25": 0.323,
+    "0.5": 0.349,
+    "0.75": 0.253,
+    "1.0": 0.21
+   }
+  }
+ ],
+ "reglage_toutes_couches": {
+  "otsu_defaut_ou_non": {
+   "precision": 0.058,
+   "rappel": 0.231,
+   "f1": 0.092,
+   "iou": 0.048
+  },
+  "foret_defaut_ou_non": {
+   "precision": 0.513,
+   "rappel": 0.376,
+   "f1": 0.434,
+   "iou": 0.277
+  },
+  "foret_f1_moyen_defauts": 0.22,
+  "foret_par_classe": {
+   "Poudre": {
+    "precision": 0.955,
+    "rappel": 0.932,
+    "f1": 0.944,
+    "iou": 0.893
+   },
+   "Pièce": {
+    "precision": 0.892,
+    "rappel": 0.955,
+    "f1": 0.922,
+    "iou": 0.856
+   },
+   "Traînée du racleur": {
+    "precision": 0.14,
+    "rappel": 0.253,
+    "f1": 0.18,
+    "iou": 0.099
+   },
+   "Étalement incomplet": {
+    "precision": 0.286,
+    "rappel": 0.216,
+    "f1": 0.246,
+    "iou": 0.14
+   },
+   "Pièce qui dépasse": {
+    "precision": 0.616,
+    "rappel": 0.226,
+    "f1": 0.33,
+    "iou": 0.198
+   },
+   "Débris": {
+    "precision": 0.138,
+    "rappel": 0.111,
+    "f1": 0.123,
+    "iou": 0.066
+   },
+   "Suie": {
+    "precision": 0.523,
+    "rappel": 0.854,
+    "f1": 0.649,
+    "iou": 0.48
+   }
+  }
+ },
+ "foret_importance_des_indices": {
+  "moyenne 0,2 mm (après fusion)": 0.194,
+  "rugosité (après fusion)": 0.12,
+  "ligne horizontale (après étalement)": 0.104,
+  "gris (après fusion)": 0.103,
+  "rugosité (après étalement)": 0.094,
+  "moyenne 0,8 mm (après fusion)": 0.088,
+  "gris (après étalement)": 0.088,
+  "moyenne 0,2 mm (après étalement)": 0.055,
+  "moyenne 3 mm (après fusion)": 0.048,
+  "moyenne 0,8 mm (après étalement)": 0.042,
+  "moyenne 3 mm (après étalement)": 0.041,
+  "ligne horizontale (après fusion)": 0.022
+ }
+}
