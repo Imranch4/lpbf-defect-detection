@@ -22,7 +22,7 @@ Le script `src/verifier_poste.py` contrôle le PC, les dossiers et les biblioth�
 
 ## Ce qu'elle ne dit pas
 
-À vérifier dans les fichiers téléchargés :
+Réponses trouvées dans les fichiers : voir [Explorer les données](02_exploration.md).
 
 - les formats des images et des annotations ;
 - le nom des classes d'anomalies ;
