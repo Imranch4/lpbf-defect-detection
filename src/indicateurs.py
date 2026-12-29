@@ -47,6 +47,7 @@ class Zone(NamedTuple):
     surface_mm2: float
     pres_d_une_piece: bool
     cadre: tuple[int, int, int, int]  # haut, bas, gauche, droite, en pixels
+    numero: int = 0  # numéro du défaut dans trouver_defauts, à partir de 1
 
 
 def points(zone: Zone, poids: Poids = POIDS) -> int:
@@ -82,8 +83,8 @@ def lister_zones(masque: np.ndarray) -> list[Zone]:
     np.minimum.at(haut, numeros, y), np.maximum.at(bas, numeros, y + 1)
     np.minimum.at(gauche, numeros, x), np.maximum.at(droite, numeros, x + 1)
     touche = np.bincount(numeros[proche[y, x]], minlength=n) > 0
-    zones = [Zone(int(c), round(float(s * MM2_PAR_PIXEL), 2), bool(t or c == DEPASSE), (int(h), int(b), int(g), int(d)))
-             for c, s, t, h, b, g, d in zip(defauts.classes, defauts.surfaces, touche, haut, bas, gauche, droite)]
+    zones = [Zone(int(c), round(float(s * MM2_PAR_PIXEL), 2), bool(t or c == DEPASSE), (int(h), int(b), int(g), int(d)), i)
+             for i, (c, s, t, h, b, g, d) in enumerate(zip(defauts.classes, defauts.surfaces, touche, haut, bas, gauche, droite), 1)]
     return sorted(zones, key=lambda z: (-points(z), -z.surface_mm2))
 
 

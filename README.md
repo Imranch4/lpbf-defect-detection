@@ -18,7 +18,7 @@ En fusion laser sur lit de poudre (LPBF), une pièce métallique se construit co
 - [x] 7. U-Net léger ([résultats provisoires](docs/07_unet.md))
 - [x] 8. Évaluation finale ([résultats](docs/08_evaluation.md))
 - [x] 9. Indicateurs par couche ([définitions et résultats](docs/09_indicateurs.md))
-- [ ] 10. Tableau de bord
+- [x] 10. Tableau de bord ([mode d'emploi](docs/10_tableau_de_bord.md))
 - [ ] 11. Documentation
 
 ## Installation (Windows)
@@ -31,5 +31,13 @@ py -3.13 -m venv .venv
 ```
 
 Les images se téléchargent à part : voir [data/README.md](data/README.md).
+
+Une fois les images et les prédictions préparées, le tableau de bord s'ouvre avec :
+
+```powershell
+.venv\Scripts\python -m streamlit run src\tableau_de_bord.py
+```
+
+![Tableau de bord](figures/10_tableau_de_bord.png)
 
 Projet personnel, sans lien officiel avec Oak Ridge National Laboratory, qui a produit les données.

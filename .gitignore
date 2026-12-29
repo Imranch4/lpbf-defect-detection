@@ -1,6 +1,7 @@
 # ---------- Secrets : ne vont JAMAIS sur GitHub ----------
 .env
 .env.*
+.streamlit/secrets.toml
 
 # ---------- Données : trop lourdes, on les retélécharge ----------
 # Seul le mode d'emploi du dossier est publié.

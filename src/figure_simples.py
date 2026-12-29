@@ -10,6 +10,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 from matplotlib.patches import Patch
 
+from affichage import COULEURS
 from donnees import RACINE
 from entrainer_simples import MODELES
 from methodes_simples import ReglageOtsu, decider, indices, otsu, probabilites
@@ -17,7 +18,6 @@ from preparer import lire_prete
 from regles import CLASSES_MODELE, DEFAUTS
 from validation import tours
 
-COULEURS = {2: "#257de0", 3: "#f2a600", 4: "#ec4647", 5: "#191919", 6: "#008a17"}
 SOURCE = "Images : Peregrine v2021-03, Oak Ridge National Laboratory, doi.org/10.13139/ORNLNCCS/1779073"
 ZONES = [  # couche, haut, gauche, titre
     (13, 700, 600, "Débris"),
