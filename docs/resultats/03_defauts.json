@@ -1,0 +1,156 @@
+{
+ "classes_du_modele": {
+  "Poudre": {
+   "part_%": 77.68,
+   "groupes": 14,
+   "part_du_groupe_principal_%": 12.3
+  },
+  "Pièce": {
+   "part_%": 13.309,
+   "groupes": 14,
+   "part_du_groupe_principal_%": 31.0
+  },
+  "Traînée du racleur": {
+   "part_%": 0.25,
+   "groupes": 12,
+   "part_du_groupe_principal_%": 44.5
+  },
+  "Étalement incomplet": {
+   "part_%": 3.549,
+   "groupes": 9,
+   "part_du_groupe_principal_%": 25.6
+  },
+  "Pièce qui dépasse": {
+   "part_%": 1.054,
+   "groupes": 14,
+   "part_du_groupe_principal_%": 83.1
+  },
+  "Débris": {
+   "part_%": 0.469,
+   "groupes": 7,
+   "part_du_groupe_principal_%": 64.7
+  },
+  "Suie": {
+   "part_%": 3.689,
+   "groupes": 14,
+   "part_du_groupe_principal_%": 22.5
+  }
+ },
+ "defauts_selon_surface_min": {
+  "50": {
+   "Traînée du racleur": 94,
+   "Étalement incomplet": 13,
+   "Pièce qui dépasse": 408,
+   "Débris": 221,
+   "total": 736,
+   "mediane_par_couche": 20.0,
+   "couches_sans_defaut": []
+  },
+  "100": {
+   "Traînée du racleur": 92,
+   "Étalement incomplet": 13,
+   "Pièce qui dépasse": 225,
+   "Débris": 195,
+   "total": 525,
+   "mediane_par_couche": 13.5,
+   "couches_sans_defaut": []
+  },
+  "200": {
+   "Traînée du racleur": 90,
+   "Étalement incomplet": 13,
+   "Pièce qui dépasse": 127,
+   "Débris": 167,
+   "total": 397,
+   "mediane_par_couche": 9.5,
+   "couches_sans_defaut": []
+  }
+ },
+ "defauts_par_couche": {
+  "4": {
+   "Traînée du racleur": 5,
+   "Étalement incomplet": 1,
+   "Pièce qui dépasse": 7
+  },
+  "6": {
+   "Traînée du racleur": 5,
+   "Étalement incomplet": 1,
+   "Pièce qui dépasse": 3,
+   "Débris": 8
+  },
+  "7": {
+   "Traînée du racleur": 2,
+   "Étalement incomplet": 1,
+   "Pièce qui dépasse": 1
+  },
+  "8": {
+   "Pièce qui dépasse": 1,
+   "Débris": 3
+  },
+  "10": {
+   "Étalement incomplet": 1
+  },
+  "11": {
+   "Traînée du racleur": 2,
+   "Pièce qui dépasse": 1
+  },
+  "12": {
+   "Traînée du racleur": 2,
+   "Pièce qui dépasse": 4,
+   "Débris": 41
+  },
+  "13": {
+   "Traînée du racleur": 9,
+   "Étalement incomplet": 2,
+   "Pièce qui dépasse": 81,
+   "Débris": 64
+  },
+  "14": {
+   "Traînée du racleur": 3,
+   "Pièce qui dépasse": 1,
+   "Débris": 57
+  },
+  "15": {
+   "Étalement incomplet": 2,
+   "Pièce qui dépasse": 5
+  },
+  "16": {
+   "Débris": 16
+  },
+  "17": {
+   "Débris": 5
+  },
+  "18": {
+   "Traînée du racleur": 1
+  },
+  "19": {
+   "Étalement incomplet": 2,
+   "Pièce qui dépasse": 2
+  },
+  "20": {
+   "Traînée du racleur": 5,
+   "Pièce qui dépasse": 45
+  },
+  "21": {
+   "Traînée du racleur": 3,
+   "Pièce qui dépasse": 36
+  },
+  "22": {
+   "Traînée du racleur": 22,
+   "Pièce qui dépasse": 15
+  },
+  "33": {
+   "Traînée du racleur": 27,
+   "Étalement incomplet": 1,
+   "Pièce qui dépasse": 14,
+   "Débris": 1
+  },
+  "161": {
+   "Traînée du racleur": 1,
+   "Étalement incomplet": 2
+  },
+  "216": {
+   "Traînée du racleur": 5,
+   "Pièce qui dépasse": 9
+  }
+ }
+}

@@ -11,7 +11,7 @@ Mesures faites sur les 20 couches laser par `src/explorer.py`. Les chiffres comp
 | Annotations | Une classe par pixel, fichiers `.npy` ; `-1` signifie « non annoté » |
 | Taille | 2 325 × 2 325 pixels, sauf la couche 161 : 2 174 × 2 174 |
 | Annotation incomplète | Couche 216 : 47,7 % des pixels ne sont pas annotés |
-| Taille réelle d'un pixel | Non indiquée : les tailles sont donc données en pixels |
+| Taille réelle d'un pixel | Non indiquée ; estimée à environ 0,1 mm dans le [cahier des charges](03_cahier_des_charges.md) |
 | Licence | Aucune indiquée, ni sur la page officielle ni dans le mode d'emploi |
 
 ![Annotations des 20 couches](../figures/02_annotations.png)
