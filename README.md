@@ -1,12 +1,14 @@
 # Détection de défauts couche par couche sur images de lit de poudre (LPBF)
 
-[![Tests](https://github.com/Imranch4/lpbf-defect-detection/actions/workflows/tests.yml/badge.svg)](https://github.com/Imranch4/lpbf-defect-detection/actions/workflows/tests.yml) · [**Rapport de 4 pages (PDF)**](docs/rapport.pdf)
+[![Tests](https://github.com/Imranch4/lpbf-defect-detection/actions/workflows/tests.yml/badge.svg)](https://github.com/Imranch4/lpbf-defect-detection/actions/workflows/tests.yml) · [**Démo en ligne**](https://lpbf-defect-detection.streamlit.app/) · [**Rapport de 4 pages (PDF)**](docs/rapport.pdf)
 
 **Un réseau de neurones léger repère-t-il les anomalies d'un lit de poudre mieux qu'une méthode simple, et avec combien de fausses alertes par couche ?**
 
 En fusion laser sur lit de poudre (LPBF), une pièce métallique se construit couche après couche : la machine étale une fine couche de poudre, puis un laser la fait fondre aux bons endroits. Une caméra photographie chaque couche. Ce projet analyse ces photos pour aider un ingénieur procédé à choisir les zones à vérifier.
 
-![Tableau de bord](figures/10_tableau_de_bord.png)
+[![Tableau de bord](figures/10_tableau_de_bord.png)](https://lpbf-defect-detection.streamlit.app/)
+
+La [démo](https://lpbf-defect-detection.streamlit.app/) contient 5 couches sur 20, dont plusieurs échecs du modèle. Après 12 heures sans visite, elle s'endort : il suffit de cliquer pour la réveiller.
 
 ## Le résultat
 

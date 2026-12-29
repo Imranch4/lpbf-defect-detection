@@ -6,12 +6,11 @@ L'outil propose des zones, l'humain décide. Les prédictions affichées viennen
 test : aucun modèle n'a vu la couche qu'il analyse ici.
 """
 import json
-import math
 
 import pandas as pd
 import streamlit as st
 
-from affichage import COULEURS, charger_couche, colorer, couches_disponibles, decrire_zone, dossier_donnees, encadrer, reduire, vue_zone
+from affichage import COULEURS, arrondir, charger_couche, colorer, couches_disponibles, decrire_zone, dossier_donnees, encadrer, reduire, vue_zone
 from indicateurs import RESULTATS
 from regles import CLASSES_MODELE
 
@@ -23,8 +22,7 @@ st.set_page_config(page_title="Lit de poudre : zones à vérifier", page_icon=":
 
 def nombre(valeur: float, decimales: int = 1) -> str:
     """Écriture française : espace pour les milliers, virgule pour les décimales. 76,5 s'arrondit à 77."""
-    valeur = math.floor(valeur * 10**decimales + 0.5) / 10**decimales
-    return f"{valeur:,.{decimales}f}".replace(",", "\u202f").replace(".", ",")
+    return f"{arrondir(valeur, decimales):,.{decimales}f}".replace(",", "\u202f").replace(".", ",")
 
 
 @st.cache_resource(max_entries=4, show_spinner="Lecture de la couche…")
