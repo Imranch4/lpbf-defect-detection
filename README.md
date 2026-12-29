@@ -25,7 +25,7 @@ En fusion laser sur lit de poudre (LPBF), une pièce métallique se construit co
 
 ```powershell
 py -3.13 -m venv .venv
-.venv\Scripts\python -m pip install -r requirements.txt
+.venv\Scripts\python -m pip install -r requirements.txt -r requirements-unet.txt
 .venv\Scripts\python src\verifier_poste.py
 .venv\Scripts\python -m pytest -q
 ```
