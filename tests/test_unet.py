@@ -6,7 +6,7 @@ torch = pytest.importorskip("torch")
 
 from donnees import NON_ANNOTE  # noqa: E402
 from entrainer_unet import predire  # noqa: E402
-from unet import Reservoir, UNet, perte, poids_classes  # noqa: E402
+from unet import Reservoir, UNet, charger, perte, poids_classes  # noqa: E402
 
 PROCESSEUR = torch.device("cpu")
 
@@ -64,3 +64,10 @@ def test_le_modele_apprend_un_exemple_simple():
 def test_prediction_couvre_toute_l_image():
     probas = predire(UNet(base=2, niveaux=3), np.zeros((2, 600, 530), np.float32), PROCESSEUR)
     assert probas.shape == (7, 600, 530) and np.allclose(probas.sum(0), 1, atol=1e-4)
+
+
+def test_modele_enregistre_puis_relu(tmp_path):
+    modele, x = UNet().eval(), torch.randn(1, 2, 32, 32)
+    torch.save({"poids": modele.state_dict(), "frequences": torch.full((7,), 1 / 7), "prudence": 0.25}, tmp_path / "m.pt")
+    relu, frequences, prudence = charger(tmp_path / "m.pt")
+    assert torch.equal(modele(x), relu(x)) and frequences.sum() == pytest.approx(1) and prudence == 0.25

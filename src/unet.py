@@ -1,4 +1,6 @@
 """Le U-Net léger, sa fonction de perte et le tirage des carrés d'entraînement."""
+from pathlib import Path
+
 import numpy as np
 import torch
 from torch import nn
@@ -117,3 +119,12 @@ class Reservoir:
         alea = torch.rand(2, taille, 1, 1, 1, device=x.device, generator=self.generateur) * 2 - 1
         bruit = torch.randn(x.shape, device=x.device, generator=self.generateur)
         return x * (1 + 0.15 * alea[0]) + 0.15 * alea[1] + 0.05 * bruit, torch.stack(masques)
+
+
+def charger(chemin: Path) -> tuple[UNet, np.ndarray, float]:
+    """Relit un modèle entraîné : (réseau, fréquence de chaque classe, prudence)."""
+    # weights_only : lit seulement des nombres, jamais du code caché dans le fichier.
+    contenu = torch.load(chemin, map_location="cpu", weights_only=True)
+    modele = UNet()
+    modele.load_state_dict(contenu["poids"])
+    return modele.eval(), contenu["frequences"].numpy(), contenu["prudence"]
