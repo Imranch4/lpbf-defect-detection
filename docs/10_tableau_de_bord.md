@@ -43,8 +43,3 @@ Sans rien télécharger, la page montre les [5 couches de démonstration](../dem
 - Les indicateurs, les défauts trouvés et les fausses alertes affichés sont identiques à ceux des étapes précédentes, pour les 20 couches.
 - Des tests automatiques ouvrent la page avec des couches inventées. Ils vérifient l'affichage, la conservation des décisions et le message en l'absence de données.
 - D'autres tests relisent les 5 couches de démonstration et retrouvent les chiffres publiés.
-
-## Limites
-
-- Les décisions ne sont pas enregistrées sur le disque : il faut télécharger le tableau avant de fermer la page.
-- La démonstration ne contient que 5 couches sur 20. Le jeu de données n'indique pas de licence : le nombre d'images publiées reste donc limité, et elles seront retirées si leurs auteurs le demandent.
