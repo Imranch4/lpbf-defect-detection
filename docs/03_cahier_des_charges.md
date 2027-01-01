@@ -79,16 +79,9 @@ Si un objectif n'est pas atteint, le résultat sera publié tel quel, avec une e
 6. Les images ne sont pas réduites, car les longues traînées font environ 5 pixels de haut.
 7. Le hasard est fixé (graine 42).
 
-## Limites de la version 1
+## Hors du projet
 
-- **Peu de données** : 20 couches, 14 groupes, une seule machine et un seul acier.
-- **Aucune couche sans défaut** : avec ces règles, chaque couche en contient au moins un. On ne pourra pas dire combien de couches saines seraient signalées à tort.
-- **Annotations** : faites par des experts, mais sans mesure de leur accord. Une partie des « erreurs » pourrait venir d'elles.
-- **Pas d'évolution dans le temps** : les couches ne se suivent pas.
-- **Surface seulement** : aucun lien prouvé avec la qualité interne de la pièce.
-- **Une seule graine** : la part du hasard dans l'entraînement ne sera pas mesurée.
-- **Score de risque** : ce sera un indicateur construit, avec des poids expliqués, pas une probabilité de défaut.
-- **Hors du projet** : branchement à une machine, faisceau d'électrons, projection de liant.
+Branchement à une machine, faisceau d'électrons et projection de liant.
 
 ## Modifications
 

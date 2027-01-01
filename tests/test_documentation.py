@@ -5,6 +5,7 @@ import re
 from donnees import RACINE
 
 README = (RACINE / "README.md").read_text(encoding="utf-8")
+PERIMETRE = (RACINE / "docs" / "perimetre.md").read_text(encoding="utf-8")
 
 
 def lire(nom):
@@ -32,10 +33,11 @@ def test_chiffres_du_readme():
         f"couvre {fr(bords['part_de_la_surface_%'], 1)} % de la surface, mais {fr(bords['part_de_la_surface_des_fausses_alertes_%']['U-Net'], 1)} %",
         "Il en trouve {trouves} sur {defauts}".format(**u["par_classe"]["Traînée du racleur"]) + f", la forêt {f['par_classe']['Traînée du racleur']['trouves']}",
         f"de {fr(duel['gain_f1_moyen'], 3)} à {fr(duel['gain_sans_un_groupe']['20-21-22'], 3)}",
-        f"obtient {ind['par_couche']['22']['U-Net']['score_risque']:.0f} au lieu de {ind['par_couche']['22']['Annotation']['score_risque']:.0f}",
     ]
     absents = [a for a in attendus if a not in README]
     assert not absents, f"Le README ne correspond plus aux résultats : {absents}"
+    couche = ind["par_couche"]["22"]
+    assert f"obtient {couche['U-Net']['score_risque']:.0f} au lieu de {couche['Annotation']['score_risque']:.0f}" in PERIMETRE
 
 
 def test_liens_vers_des_fichiers_existants():

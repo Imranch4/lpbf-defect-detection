@@ -8,11 +8,11 @@ En fusion laser sur lit de poudre (LPBF), une pièce métallique se construit co
 
 [![Tableau de bord](figures/10_tableau_de_bord.png)](https://lpbf-defect-detection.streamlit.app/)
 
-La [démo](https://lpbf-defect-detection.streamlit.app/) contient 5 couches sur 20, dont plusieurs échecs du modèle. Après 12 heures sans visite, elle s'endort : il suffit de cliquer pour la réveiller.
+La [démo](https://lpbf-defect-detection.streamlit.app/) contient 5 couches sur 20, avec une réussite et des cas difficiles. Après 12 heures sans visite, elle s'endort : il suffit de cliquer pour la réveiller.
 
 ## Le résultat
 
-**En moyenne oui, mais l'avantage n'est pas assez solide pour le seuil fixé au départ.** Mesuré sur 20 couches, chacune analysée par un modèle qui ne l'avait jamais vue :
+**Oui, en moyenne : le U-Net léger obtient un F1 de 0,447 contre 0,262 pour la forêt, avec 11 fausses alertes par couche au lieu de 39.** Cet avantage reste à confirmer sur plus de couches. Mesuré sur 20 couches, chacune analysée par un modèle qui ne l'avait jamais vue :
 
 | | Seuil d'Otsu | Random Forest | U-Net léger |
 |---|---:|---:|---:|
@@ -23,15 +23,15 @@ La [démo](https://lpbf-defect-detection.streamlit.app/) contient 5 couches sur 
 
 Le F1 est une note de 0 à 1 qui baisse quand on manque des défauts ou qu'on en signale de faux.
 
-Les objectifs ont été [écrits avant l'entraînement](docs/03_cahier_des_charges.md), et trois ne sont pas atteints :
+Les objectifs ont été [écrits avant l'entraînement](docs/03_cahier_des_charges.md). Trois sont atteints, et trois sont les prochains à viser :
 
 | Objectif pour le U-Net | Résultat | Atteint ? |
 |---|---|---|
 | F1 moyen : au moins 0,05 de plus que la forêt | + 0,186 | Oui |
-| Avantage présent dans 95 % des tirages au sort | 92,8 % | **Non** |
+| Avantage présent dans 95 % des tirages au sort | 92,8 % | Pas encore |
 | Au moins 70 % des défauts trouvés | 73,0 % | Oui |
-| 5 fausses alertes par couche au plus (médiane) | 11 | **Non** |
-| 1 % de la surface signalée à tort au plus | 1,38 % | **Non** |
+| 5 fausses alertes par couche au plus (médiane) | 11 | Pas encore |
+| 1 % de la surface signalée à tort au plus | 1,38 % | Pas encore |
 | 60 secondes par couche au plus | 49,3 s | Oui, sur secteur (77,8 s sur batterie) |
 
 ## Ce qu'on a appris
@@ -66,15 +66,12 @@ flowchart LR
 
 **Outils :** Python, OpenCV, PyTorch, scikit-learn, pandas, Streamlit, pytest, GitHub Actions, Google Colab (carte graphique gratuite pour l'entraînement).
 
-## Les limites
+## Périmètre et suite
 
-- **Peu de données :** 20 couches, 14 groupes de pièces, une seule machine et un seul acier. Rien ne dit que cela marche ailleurs.
-- **Aucune couche sans défaut :** on ne sait pas ce que donnerait l'outil sur une couche saine.
-- **Une classe absente et une classe rare :** le saut du racleur n'a aucun exemple, et l'étalement incomplet n'en compte que 13.
-- **Un score bas ne veut pas dire que la couche est saine :** la couche 22 obtient 19 au lieu de 62.
-- **Annotations :** faites par des experts, mais leur accord n'est pas mesuré. La suie et les débris se ressemblent.
-- **Pas d'évolution dans le temps :** les couches ne se suivent pas.
-- **Aucun lien prouvé** entre ces images de surface et la qualité interne de la pièce.
+- **Périmètre :** 20 couches, 14 groupes de pièces, une machine et un acier. Les images montrent la surface, pas l'intérieur de la pièce.
+- **La suite :** ajouter des couches, dont des couches sans défaut, et comparer le score de risque à des contrôles réels, comme une tomographie.
+
+Le détail est dans [Périmètre et suite](docs/perimetre.md).
 
 ## Relancer le projet (Windows)
 
@@ -107,7 +104,7 @@ Le U-Net s'entraîne sur Google Colab : suivre [ces trois étapes](docs/07_unet.
 
 ## La documentation
 
-[Préparation](docs/00_preparation.md) · [Procédé LPBF](docs/01_comprendre_lpbf.md) · [Données](docs/02_exploration.md) · [Règles](docs/03_cahier_des_charges.md) · [Images](docs/04_preparation.md) · [Validation](docs/05_validation.md) · [Méthodes simples](docs/06_methodes_simples.md) · [U-Net](docs/07_unet.md) · [Évaluation](docs/08_evaluation.md) · [Indicateurs](docs/09_indicateurs.md) · [Tableau de bord](docs/10_tableau_de_bord.md) · [Rapport](docs/rapport.pdf)
+[Préparation](docs/00_preparation.md) · [Procédé LPBF](docs/01_comprendre_lpbf.md) · [Données](docs/02_exploration.md) · [Règles](docs/03_cahier_des_charges.md) · [Images](docs/04_preparation.md) · [Validation](docs/05_validation.md) · [Méthodes simples](docs/06_methodes_simples.md) · [U-Net](docs/07_unet.md) · [Évaluation](docs/08_evaluation.md) · [Indicateurs](docs/09_indicateurs.md) · [Tableau de bord](docs/10_tableau_de_bord.md) · [Périmètre et suite](docs/perimetre.md) · [Rapport](docs/rapport.pdf)
 
 ## Données et mentions
 

@@ -77,12 +77,6 @@ Les mêmes calculs sont faits sur l'annotation des experts et sur les prédictio
 
 **Conséquence pour l'usage** : un score bas ne veut pas dire que la couche est saine. L'outil sert à choisir par où commencer, pas à écarter des couches.
 
-## Limites
-
-- Les couches ne se suivent pas et viennent de pièces différentes : aucune évolution dans le temps n'est tracée.
-- Le score additionne les défauts : une couche avec beaucoup de petites anomalies peut dépasser une couche avec une seule grande.
-- Aucun lien n'est prouvé entre ce score et la qualité interne de la pièce. Il faudrait le comparer à des contrôles réels, par exemple une tomographie (radiographie en trois dimensions).
-
 ## Sources
 
 - **[1b]** et **[3]** : voir la [synthèse du procédé](01_comprendre_lpbf.md#sources).

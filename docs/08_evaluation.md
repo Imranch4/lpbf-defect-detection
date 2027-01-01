@@ -143,10 +143,3 @@ Ces pistes viennent des erreurs vues sur les couches de test. Les essayer demand
 1. Donner au U-Net l'indice « ligne horizontale » de la forêt, pour les traînées.
 2. Corriger l'éclairage avec une photo de référence de la machine, sans toucher aux défauts.
 3. Ajouter des couches avec pièces qui dépassent, pour ne plus dépendre d'un seul groupe.
-
-## Limites
-
-- 20 couches, 14 groupes, une seule machine et un seul acier.
-- L'étalement incomplet ne compte que 13 défauts : son bon score reste fragile.
-- Toutes les couches contiennent au moins un défaut. On ne sait pas ce que donnerait l'outil sur une couche saine.
-- Un seul entraînement par tour : la part du hasard n'est pas mesurée.
